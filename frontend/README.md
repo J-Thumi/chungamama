@@ -22,10 +22,17 @@ production image) and then `docker compose up frontend` from the repo root.
 **TODO:** restore the real frontend source from wherever it was developed,
 commit it here, and switch the Dockerfile to a normal multi-stage build
 (`npm ci && npm run build`). Until then, frontend changes can only be made
-by patching build output — for example the homepage `<title>` was changed
-from "Home" to "Chungamama" by bind-mounting patched
-`.next/server/app/index.html` and `.next/server/chunks/980.js` over the
-production container. That is a stopgap, not a workflow.
+by patching build output — for example the brand name was changed from
+"Home" to "Chungamama" everywhere (page titles, navbar/header, footer,
+copyright and page copy on all pages) by bind-mounting patched
+`.next/server/app/`, `.next/server/chunks/980.js`,
+`.next/static/chunks/app/` and the shared i18n chunk
+`.next/static/chunks/182-*.js` over the production container, with
+cache-busted script URLs (`?v=brand2`) and an nginx `no-cache` rule for
+`/_next/static/chunks/` so returning visitors don't keep the old brand
+from the immutable chunk cache. That is a stopgap, not a workflow: when
+source is restored, set the brand name to **Chungamama** in the site
+config / i18n dictionary instead.
 
 ## Notes
 

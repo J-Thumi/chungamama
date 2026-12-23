@@ -227,9 +227,10 @@ Production runs on CapRover (Docker Swarm) behind nginx with Let's Encrypt:
   volume so restarts don't re-download models.
 - The December 2026 runtime patches (RAG warm-up, connection-pool
   pre-ping, Ollama env-driven model/`num_predict`, backend 300s chat
-  timeout, ASR syntax fix, homepage title) are baked into the source in
-  this repo — except the title, which is a bind-mounted build-output patch
-  until frontend source is restored.
+  timeout, ASR syntax fix, brand name "Home" → "Chungamama") are baked
+  into the source in this repo — except the brand rename, which is a
+  bind-mounted build-output patch (titles, navbar, footer, copyright,
+  copy; see `frontend/README.md`) until frontend source is restored.
 
 ## License
 
