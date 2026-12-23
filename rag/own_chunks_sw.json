@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "own-nausea-1-sw",
+    "topic": "nausea-vomiting",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Kichefuchefu na kutapika mwanzoni mwa ujauzito",
+    "text": "Kujisikia kichefuchefu au kutapika ni jambo la kawaida mwanzoni mwa ujauzito, na kunaweza kutokea asubuhi au wakati wowote wa siku. WHO inapendekeza kwamba tangawizi, chamomile, vitamini B6 au tiba ya sindano (acupuncture) vinaweza kutumika kupunguza kichefuchefu mwanzoni mwa ujauzito, kulingana na anachopendelea mwanamke na kinachopatikana kwake. Chaguo hizi hazitarajiwi kumdhuru mama wala mtoto. Wanawake wanapaswa kuambiwa kwamba kichefuchefu na kutapika kwa kawaida hupungua katika nusu ya pili ya ujauzito. Dawa za kuzuia kichefuchefu huwekwa kwa wanawake ambao dalili zao zinawasumbua sana na hazipungui kwa chaguo hizi, na hutumiwa chini ya usimamizi wa daktari. Mwanamke mwenye wasiwasi anapaswa kumwambia muuguzi au mkunga katika ziara yake ijayo kliniki.",
+    "source": "WHO recommendations on antenatal care for a positive pregnancy experience (WHO, 2016)",
+    "source_urls": [
+      "https://bigg-rec.bvsalud.org/en/recommendations/65aec23ee7dcddeea27901409912d21bc275cf9c"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-nausea-1",
+    "english_text": "Feeling sick or vomiting is common in early pregnancy, and it can happen in the morning or at any time of day. WHO recommends that ginger, chamomile, vitamin B6 or acupuncture can be used to ease nausea in early pregnancy, chosen according to what the woman prefers and what is available to her. These options are thought unlikely to harm the mother or the baby. Women should be told that nausea and vomiting usually settle in the second half of pregnancy. Anti-sickness medicines are kept for women whose symptoms are distressing and not relieved by these options, and are used under a doctor's supervision. A woman who is worried should mention it to her nurse or midwife at her next visit.",
+    "english_heading": "Nausea and vomiting in early pregnancy"
+  },
+  {
+    "id": "own-nausea-2-sw",
+    "topic": "nausea-vomiting",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "urgent",
+    "heading": "Kutapika kunakohitaji huduma sasa: upungufu wa maji mwilini na kutapika kupita kiasi",
+    "text": "Kutapika kupita kiasi wakati wa ujauzito (hyperemesis) kunahitaji huduma ya matibabu. Huduma za afya zinataja ishara hizi za hatari: kutapika sana na kwa muda mrefu (zaidi ya mara tatu au nne kwa siku); kushindwa kubakiza chakula au maji tumboni; kupungua uzito; uchovu usio wa kawaida, kizunguzungu au kuzimia; kutoa mkojo mweusi au kidogo sana; moyo kudunda kwa nguvu; damu kwenye matapishi; shida ya kumeza mate; ngozi iliyofifia na kavu; maumivu ya kichwa au kuchanganyikiwa. Mwanamke anayetapika sana na hawezi kubakiza maji tumboni anapaswa kutafuta msaada wa matibabu mapema, bila kusubiri ziara yake ijayo.",
+    "source": "Illawarra Shoalhaven Local Health District (NSW Health), Hyperemesis gravidarum patient information",
+    "source_urls": [
+      "https://www.islhd.health.nsw.gov.au/sites/default/files/maternity-womens/Wendy%20K/Hyperemesis_Gravidarum.pdf"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-nausea-2",
+    "english_text": "Severe vomiting in pregnancy (hyperemesis) needs medical care. Health services list these warning signs: vomiting that is severe and prolonged (more than three or four times a day); being unable to keep down food or water; weight loss; unusual tiredness, dizziness or fainting; passing dark-coloured or very little urine; a pounding heartbeat; blood in the vomit; trouble swallowing saliva; pale, dry skin; headaches or confusion. A woman with severe vomiting who cannot keep fluids down should seek medical help early, without waiting for her next visit.",
+    "english_heading": "Vomiting that needs care now: dehydration and severe vomiting"
+  },
+  {
+    "id": "own-back-1-sw",
+    "topic": "back-pain",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Maumivu ya mgongo na nyonga wakati wa ujauzito",
+    "text": "Maumivu ya sehemu ya chini ya mgongo na ya nyonga ni ya kawaida wakati wa ujauzito. WHO inapendekeza mazoezi ya mara kwa mara katika kipindi chote cha ujauzito ili kuzuia maumivu ya sehemu ya chini ya mgongo na nyonga. Njia nyingine, kama vile tiba ya viungo (physiotherapy), mkanda wa kusaidia tumbo na tiba ya sindano, zinaweza kutumika kulingana na anachopendelea mwanamke na kinachopatikana. Mwanamke ambaye maumivu yake ya mgongo ni makali kama kuchomwa, yanazidi, au yanamzuia kutembea anapaswa kumwambia muuguzi au mkunga kliniki ili achunguzwe.",
+    "source": "WHO recommendations on antenatal care for a positive pregnancy experience (WHO, 2016), low back and pelvic pain",
+    "source_urls": [
+      "https://bigg-rec.bvsalud.org/en/recommendations/8444dd83739b671dda63c2cf28784a67796d87eb"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-back-1",
+    "english_text": "Low back and pelvic pain are common in pregnancy. WHO recommends regular exercise throughout pregnancy to prevent low back and pelvic pain. Other options, such as physiotherapy, a support belt and acupuncture, can be used according to the woman's preference and what is available. A woman whose back pain is sharp, getting worse, or stopping her from moving should tell her nurse or midwife at the clinic so she can be examined.",
+    "english_heading": "Back and pelvic pain in pregnancy"
+  },
+  {
+    "id": "own-back-2-sw",
+    "topic": "back-pain",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Maumivu ya mgongo au tumbo pamoja na ishara za hatari",
+    "text": "Orodha ya ishara za hatari ya afya ya umma ya Quebec haijumuishi maumivu ya mgongo peke yake. Lakini mwanamke mjamzito anapaswa kumwona mhudumu wa afya mara moja ikiwa ana maumivu makali ya tumbo, kutokwa na damu ukeni, kupoteza maji kutoka ukeni, mikazo ya mara kwa mara kabla ya wiki 37, homa, au amepigwa kwa nguvu tumboni. Hizi zinaweza kuwa ishara za tatizo la ujauzito na hazipaswi kusubiri ziara yake ijayo.",
+    "source": "Institut national de sante publique du Quebec, Warning signs during pregnancy (updated 17 Feb 2026)",
+    "source_urls": [
+      "https://www.inspq.qc.ca/en/tiny-tot/pregnancy/health-safety/health-problems/warning-signs"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-back-2",
+    "english_text": "The Quebec public-health list of warning signs does not include back pain by itself. But a pregnant woman should see a health professional right away if she has severe abdominal pain, vaginal bleeding, a loss of fluid from the vagina, regular contractions before 37 weeks, a fever, or has had a heavy blow to the belly. These can be signs of a problem with the pregnancy and should not wait for her next visit.",
+    "english_heading": "Back or belly pain together with warning signs"
+  },
+  {
+    "id": "own-legs-1-sw",
+    "topic": "swollen-legs-veins",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Miguu kuvimba na mishipa ya varicose",
+    "text": "Miguu kuvimba na mishipa inayouma au inayoonekana ni vya kawaida wakati wa ujauzito. WHO inapendekeza njia zisizo za dawa kudhibiti mishipa ya varicose na uvimbe (oedema): soksi za kubana (compression stockings), kuinua miguu juu, na kuloweka mwili majini, kulingana na anachopendelea mwanamke na kinachopatikana. Mwanamke mwenye miguu iliyovimba au inayouma anapaswa kusema hivyo katika ziara yake ijayo kliniki ili muuguzi apime shinikizo lake la damu na atafute ishara nyingine.",
+    "source": "WHO recommendations on antenatal care for a positive pregnancy experience (WHO, 2016), varicose veins and oedema",
+    "source_urls": [
+      "https://bigg-rec.bvsalud.org/en/recommendations/78ace0e6fd22abcbefda661b6bee6d0a5edfa948"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-legs-1",
+    "english_text": "Swollen legs and painful or visible veins are common in pregnancy. WHO recommends non-drug options to manage varicose veins and swelling (oedema): compression stockings, raising the legs, and water immersion, chosen according to the woman's preference and what is available. A woman with swollen or aching legs should mention it at her next clinic visit so that the nurse can check her blood pressure and look for other signs.",
+    "english_heading": "Swollen legs and varicose veins"
+  },
+  {
+    "id": "own-legs-2-sw",
+    "topic": "swollen-legs-veins",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Uvimbe unaohitaji huduma sasa",
+    "text": "Mwanamke mjamzito anapaswa kumwona mhudumu wa afya mara moja ikiwa uvimbe unasambaa hadi mikononi na usoni pamoja na miguu, ikiwa ana maumivu makali ya kichwa, maumivu ya juu ya tumbo, au mabadiliko ya ghafla ya kuona, au ikiwa mguu mmoja tu unauma na umevimba. Shinikizo la damu zaidi ya 140/90 pia linapaswa kuripotiwa. Ishara hizi zinaweza kumaanisha tatizo kubwa na hazipaswi kusubiri.",
+    "source": "Institut national de sante publique du Quebec, Warning signs during pregnancy (updated 17 Feb 2026)",
+    "source_urls": [
+      "https://www.inspq.qc.ca/en/tiny-tot/pregnancy/health-safety/health-problems/warning-signs"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-legs-2",
+    "english_text": "A pregnant woman should see a health professional right away if swelling spreads to her hands and face as well as her legs, if she has a severe headache, pain in the upper belly, or a sudden change in her vision, or if one leg only is painful and swollen. A blood pressure above 140/90 should also be reported. These signs can mean a serious problem and should not wait.",
+    "english_heading": "Swelling that needs care now"
+  },
+  {
+    "id": "own-sleep-1-sw",
+    "topic": "sleep-position",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Mkao wa kulala kuanzia wiki 28",
+    "text": "Kuanzia wiki 28 za ujauzito, NSW Health inashauri wanawake walale kwa upande kila wanapolala: usiku, wanapoamka na kurudi kulala, na wakati wa kulala mchana. Upande wowote, kushoto au kulia, unaonekana kuwa salama sawa, kwa hiyo mwanamke anaweza kutumia upande unaomfaa zaidi. Akiamka amelala chali asiwe na wasiwasi, ageuke tu aelekee upande. Uchambuzi wa tafiti wa mwaka 2019 uligundua kuwa wanawake waliolala chali mwishoni mwa ujauzito walikuwa na uwezekano mkubwa zaidi wa kujifungua mtoto aliyekufa mwishoni mwa ujauzito (adjusted odds ratio 2.63).",
+    "source": "NSW Health, Maternal sleep position in late pregnancy: information for maternity clinicians (updated 11 Oct 2019)",
+    "source_urls": [
+      "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/maternity/Pages/side-sleeping-clinicians.aspx"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-sleep-1",
+    "english_text": "From 28 weeks of pregnancy, NSW Health advises women to sleep on their side for every sleep: at night, when going back to sleep after waking, and for daytime naps. Either side, left or right, appears equally safe, so a woman can use the side that is more comfortable for her. If she wakes up on her back she should not worry, she should simply roll back onto her side. A 2019 analysis of studies found that women who went to sleep on their backs in late pregnancy had a higher chance of late stillbirth (adjusted odds ratio 2.63).",
+    "english_heading": "Sleeping position from 28 weeks"
+  },
+  {
+    "id": "own-bleed-1-sw",
+    "topic": "bleeding-pregnancy",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Kutokwa na damu ukeni au kuvuja maji wakati wa ujauzito",
+    "text": "Kituo cha Marekani cha Kudhibiti Magonjwa (CDC) kinataja kutokwa na damu ukeni zaidi ya madoa tu, kuvuja kwa maji kutoka ukeni, na ute wenye harufu mbaya kuwa ishara za hatari za dharura wakati wa ujauzito. Mwanamke mwenye ishara yoyote kati ya hizi anapaswa kupata huduma ya matibabu mara moja na amwambie mhudumu wa afya kwamba ni mjamzito. Ikiwa hana uhakika kama anachokiona ni cha hatari, CDC inamshauri azungumze na mhudumu wake wa afya. Kwa kuwa chanzo hakiwezi kujulikana nyumbani, anapaswa kwenda kituo cha afya siku hiyo hiyo badala ya kusubiri ziara yake ijayo.",
+    "source": "US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign)",
+    "source_urls": [
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-bleed-1",
+    "english_text": "The US Centers for Disease Control and Prevention (CDC) lists vaginal bleeding that is more than spotting, fluid leaking from the vagina, and foul-smelling discharge as urgent warning signs during pregnancy. A woman with any of these should get medical care immediately and tell the health worker that she is pregnant. If she is unsure whether what she sees is serious, the CDC advises her to talk to her health care provider. Because the cause cannot be known at home, she should go to a health facility the same day rather than wait for her next visit.",
+    "english_heading": "Vaginal bleeding or leaking fluid during pregnancy"
+  },
+  {
+    "id": "own-move-1-sw",
+    "topic": "reduced-movement",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Mtoto kusogea kidogo kuliko kawaida",
+    "text": "CDC inataja mtoto kusogea kidogo, yaani mtoto anasogea chini ya awali au anaonekana ameacha kusogea, kuwa ishara ya hatari ya dharura wakati wa ujauzito. Hakuna idadi moja ya misogeo ambayo ni ya kawaida kwa kila mtoto, kwa hiyo kinachojalisha ni mabadiliko kutoka kile mama anachokihisi kwa kawaida. Mama anayegundua hili anapaswa kutafuta huduma ya matibabu mara moja. Asisubiri hadi kesho kuona kama mtoto atasogea tena.",
+    "source": "US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign)",
+    "source_urls": [
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-move-1",
+    "english_text": "The CDC lists decreased baby movement, meaning the baby moves less than before or seems to have stopped, as an urgent warning sign in pregnancy. There is no single number of movements that is normal for every baby, so what matters is a change from what the mother usually feels. A mother who notices this should seek medical care immediately. She should not wait until the next day to see whether the baby moves again.",
+    "english_heading": "Baby moving less than usual"
+  },
+  {
+    "id": "own-bp-1-sw",
+    "topic": "high-bp-headache",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Maumivu makali ya kichwa, mabadiliko ya kuona, au uvimbe wa uso na mikono",
+    "text": "CDC inataja ishara hizi za hatari za dharura: maumivu ya kichwa yasiyoisha au yanayozidi, ikiwa ni pamoja na maumivu makali ya ghafla ya kichwa yanayoendelea licha ya dawa au yanayoambatana na kuona ukungu au kizunguzungu; mabadiliko ya kuona kama vile mianga inayomweka, madoa meusi, kupoteza kuona kwa muda, kuona ukungu au kuona mara mbili; na uvimbe mkubwa wa mikono au uso, kwa mfano uvimbe unaofanya iwe vigumu kukunja vidole au unaofanya macho kuvimba na kuwa magumu kufungua. CDC inasema hili ni tofauti na uvimbe wa kawaida wa ujauzito. Hizi zinaweza kuwa ishara za shinikizo la damu la juu sana wakati wa ujauzito (pre-eclampsia). Mwongozo wa WHO kwa wahudumu wa afya unaeleza pre-eclampsia kali kama shinikizo la damu la chini (diastolic) la 110 au zaidi, au 90 au zaidi pamoja na protini kwenye mkojo na maumivu makali ya kichwa, kuona ukungu au maumivu ya juu ya tumbo, na unasema hutibiwa kwa magnesium sulphate. Mwanamke mwenye ishara hizi anapaswa kwenda kituo cha afya mara moja.",
+    "source": "US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign); WHO, Pregnancy, childbirth, postpartum and newborn care: a guide for essential practice, 3rd edition (2015)",
+    "source_urls": [
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "https://www.ncbi.nlm.nih.gov/books/NBK326674/"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-bp-1",
+    "english_text": "The CDC lists these as urgent warning signs: a headache that will not go away or gets worse, including a sudden severe headache that continues despite medicine or comes with blurred vision or dizziness; changes in vision such as flashing lights, blind spots, temporary loss of sight, blurry or double vision; and extreme swelling of the hands or face, for example swelling that makes it hard to bend the fingers or makes the eyes puffy and hard to open. The CDC notes this is different from typical pregnancy swelling. These can be signs of dangerously high blood pressure in pregnancy (pre-eclampsia). WHO's guide for health workers describes severe pre-eclampsia as a diastolic blood pressure of 110 or more, or 90 or more together with protein in the urine and a severe headache, blurred vision or pain in the upper belly, and says it is treated with magnesium sulphate. A woman with these signs should go to a health facility immediately.",
+    "english_heading": "Severe headache, changes in vision, or swelling of the face and hands"
+  },
+  {
+    "id": "own-fever-1-sw",
+    "topic": "fever-pregnancy",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Homa wakati wa ujauzito au baada ya kujifungua",
+    "text": "CDC inataja homa ya nyuzi joto 100.4 Fahrenheit (takriban nyuzi joto 38 Celsius) au zaidi kuwa ishara ya hatari ya dharura wakati wa ujauzito na katika mwaka mmoja baada ya kujifungua. Mwongozo wa WHO kwa wahudumu wa afya unasema kwamba wakati wa uchungu na kujifungua, joto la mwili linalozidi nyuzi 38 na kuendelea kuwa juu, pamoja na kutetemeka kwa baridi, ute wenye harufu mbaya au maumivu ya kuguswa sehemu ya chini ya tumbo, ni ishara ya maambukizi ya mfuko wa uzazi yanayohitaji matibabu ya haraka kwa viuavijasumu (antibiotics) na kupelekwa hospitalini. Mwanamke mwenye homa anapaswa kwenda kituo cha afya ili chanzo kitafutwe.",
+    "source": "US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign); WHO, Pregnancy, childbirth, postpartum and newborn care: a guide for essential practice, 3rd edition (2015)",
+    "source_urls": [
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "https://www.ncbi.nlm.nih.gov/books/NBK326674/"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-fever-1",
+    "english_text": "The CDC lists a fever of 100.4 degrees Fahrenheit (about 38 degrees Celsius) or higher as an urgent warning sign during pregnancy and in the year after birth. WHO's guide for health workers says that around labour and birth, a temperature above 38 degrees that stays high, together with chills, foul-smelling discharge or tenderness in the lower belly, is a sign of infection of the womb that needs urgent treatment with antibiotics and referral. A woman with a fever should go to a health facility so that the cause can be found.",
+    "english_heading": "Fever in pregnancy or after birth"
+  },
+  {
+    "id": "own-anaemia-1-sw",
+    "topic": "anaemia-iron",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Vidonge vya madini ya chuma na asidi ya foliki",
+    "text": "WHO inapendekeza wanawake wajawazito wameze vidonge vya madini ya chuma na asidi ya foliki kila siku, vyenye miligramu 30 hadi 60 za madini ya chuma na mikrogramu 400 (miligramu 0.4) za asidi ya foliki. Lengo ni kuzuia upungufu wa damu kwa mama, maambukizi baada ya kujifungua, mtoto kuzaliwa na uzito mdogo, na kujifungua mapema. Asidi ya foliki inapaswa kuanza mapema iwezekanavyo, ikiwezekana kabla ya ujauzito, ili kuzuia kasoro za mrija wa neva kwa mtoto. Mwanamke anapaswa kumeza vidonge anavyopewa na kliniki yake na asiache bila kumwuliza muuguzi. Amwambie muuguzi vidonge vikimsumbua tumbo.",
+    "source": "WHO e-Library of Evidence for Nutrition Actions, Daily iron and folic acid supplementation in pregnancy",
+    "source_urls": [
+      "https://www.who.int/tools/elena/interventions/daily-iron-pregnancy"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-anaemia-1",
+    "english_text": "WHO recommends that pregnant women take iron and folic acid by mouth every day, with 30 mg to 60 mg of elemental iron and 400 micrograms (0.4 mg) of folic acid. The aim is to prevent anaemia in the mother, infection after birth, a baby with low birth weight, and early birth. Folic acid should be started as early as possible, ideally before pregnancy, to prevent neural tube defects in the baby. A woman should take the tablets her clinic gives her and should not stop without asking the nurse. She should tell the nurse if the tablets upset her stomach.",
+    "english_heading": "Iron and folic acid tablets"
+  },
+  {
+    "id": "own-anaemia-2-sw",
+    "topic": "anaemia-iron",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Ishara za upungufu mkubwa wa damu",
+    "text": "Mwongozo wa WHO kwa wahudumu wa afya unaeleza upungufu mkubwa wa damu kama kiwango cha hemoglobini chini ya 7 g/dl, au kupauka sana, au kupauka kokote pamoja na kupumua zaidi ya mara 30 kwa dakika. Mwanamke mwenye hali hizi anahitaji kupelekwa hospitalini haraka. Kutokwa na damu wakati wa uchungu, kujifungua au baada ya kujifungua ni sababu ya mhudumu wa afya kupima hemoglobini na kuangalia kupauka. Mwanamke aliyepauka sana na anayehema anapaswa kwenda kituo cha afya bila kuchelewa.",
+    "source": "WHO, Pregnancy, childbirth, postpartum and newborn care: a guide for essential practice, 3rd edition (2015)",
+    "source_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK326674/"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-anaemia-2",
+    "english_text": "WHO's guide for health workers describes severe anaemia as a haemoglobin below 7 g/dl, or severe paleness, or any paleness together with more than 30 breaths a minute. A woman with these findings needs urgent referral to hospital. Bleeding during labour, delivery or after birth is a reason for the health worker to check her haemoglobin and look for paleness. A woman who is very pale and breathless should go to a health facility without delay.",
+    "english_heading": "Signs of severe anaemia"
+  },
+  {
+    "id": "own-faint-1-sw",
+    "topic": "general-danger-signs",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Kuzimia, shida ya kupumua, maumivu ya kifua, maumivu makali ya tumbo",
+    "text": "CDC inataja ishara hizi za hatari za dharura wakati wa ujauzito na katika mwaka mmoja baada ya kujifungua: kizunguzungu au kuzimia; shida ya kupumua, ikiwa ni pamoja na kukosa pumzi ghafla au kwa muda mrefu au kuhema unapolala chali; maumivu ya kifua au moyo kudunda kwa kasi au kwa mpangilio usio wa kawaida; maumivu makali ya tumbo yasiyoisha; na uvimbe, wekundu au maumivu katika mguu mmoja au mkono mmoja. Mwanamke mwenye ishara yoyote kati ya hizi anapaswa kutafuta huduma ya matibabu mara moja.",
+    "source": "US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign)",
+    "source_urls": [
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-faint-1",
+    "english_text": "The CDC lists these as urgent warning signs in pregnancy and in the year after birth: dizziness or fainting; trouble breathing, including sudden or ongoing shortness of breath or breathlessness when lying flat; chest pain or a racing or irregular heartbeat; severe belly pain that does not go away; and swelling, redness or pain in one leg or arm. A woman with any of these should seek medical care immediately.",
+    "english_heading": "Fainting, trouble breathing, chest pain, severe belly pain"
+  },
+  {
+    "id": "own-waters-1-sw",
+    "topic": "waters-breaking",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Maji kuvuja kutoka ukeni",
+    "text": "CDC inataja kuvuja kwa maji kutoka ukeni wakati wa ujauzito kuwa ishara ya hatari ya dharura, pamoja na kutokwa na damu zaidi ya madoa tu na ute wenye harufu mbaya. Mwongozo wa WHO kwa wahudumu wa afya unachukulia pengo la zaidi ya saa 18 baada ya maji (chupa) kuvunjika kuwa ishara ya hatari ya maambukizi kwa mama na mtoto, na unapendekeza viuavijasumu na kupelekwa hospitalini haraka ikiwa pia kuna homa. Mwanamke ambaye maji yake yamevunjika anapaswa kwenda kituo cha afya na asisubiri uchungu uanze.",
+    "source": "US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign); WHO, Pregnancy, childbirth, postpartum and newborn care: a guide for essential practice, 3rd edition (2015)",
+    "source_urls": [
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "https://www.ncbi.nlm.nih.gov/books/NBK326674/"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-waters-1",
+    "english_text": "The CDC lists fluid leaking from the vagina during pregnancy as an urgent warning sign, together with bleeding that is more than spotting and foul-smelling discharge. WHO's guide for health workers treats a gap of more than 18 hours after the waters break as a sign of a risk of infection for the mother and baby, and recommends antibiotics and urgent referral when there is also a fever. A woman whose waters break should go to a health facility and should not wait for contractions to start.",
+    "english_heading": "Fluid leaking from the vagina"
+  },
+  {
+    "id": "own-pph-1-sw",
+    "topic": "bleeding-after-birth",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Kutokwa na damu nyingi baada ya kujifungua",
+    "text": "CDC inataja ishara hizi za hatari za dharura baada ya kujifungua: kutokwa na damu nyingi inayoloweka pedi moja au zaidi ndani ya saa moja, kutoa mabonge ya damu makubwa kuliko yai au vipande vya tishu, na ute wenye harufu mbaya. Mkutano wa WHO kuhusu huduma baada ya kujifungua unaripoti kwamba hatari ya kutokwa na damu nyingi na matatizo mengine makubwa ni kubwa zaidi katika siku ya kwanza baada ya kujifungua, ndiyo sababu mhudumu stadi wa afya anapaswa kumwangalia kwa karibu mama na mtoto katika saa 24 za kwanza. Mwanamke mwenye ishara hizi anapaswa kutafuta huduma ya matibabu mara moja, na akiwa nyumbani mtu anapaswa kumpeleka kituo cha afya mara moja.",
+    "source": "US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign); WHO Technical Consultation on Postpartum and Postnatal Care (2010)",
+    "source_urls": [
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "https://www.ncbi.nlm.nih.gov/books/NBK310595/"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-pph-1",
+    "english_text": "The CDC lists these as urgent warning signs after birth: heavy bleeding that soaks one or more pads in an hour, passing clots larger than an egg or pieces of tissue, and foul-smelling discharge. A WHO consultation on postnatal care reports that the risk of heavy bleeding and other serious problems is highest in the first day after birth, which is why a skilled attendant should supervise mother and baby closely in the first 24 hours. A woman with these signs should seek medical care immediately, and if she is at home someone should take her to a facility straight away.",
+    "english_heading": "Heavy bleeding after birth"
+  },
+  {
+    "id": "own-postnatal-2-sw",
+    "topic": "postnatal-checks",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Ishara za hatari kwa mama katika mwaka mmoja baada ya kujifungua",
+    "text": "CDC inataja ishara hizi za hatari za dharura baada ya kujifungua: homa ya nyuzi joto 38 au zaidi; maumivu ya kichwa yasiyoisha au mabadiliko ya kuona; uvimbe mkubwa, wekundu au maumivu katika mguu mmoja au mkono mmoja katika wiki 6 za kwanza; shida ya kupumua au maumivu ya kifua; uchovu mwingi usiopungua kwa kulala au unaofanya iwe vigumu kujitunza au kumtunza mtoto; na mawazo ya kujidhuru au kumdhuru mtoto wake. Mwanamke mwenye ishara yoyote kati ya hizi anapaswa kutafuta huduma ya matibabu mara moja na aseme kwamba amejifungua hivi karibuni.",
+    "source": "US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign)",
+    "source_urls": [
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-postnatal-2",
+    "english_text": "The CDC lists these urgent warning signs after birth: fever of 38 degrees or higher; headache that does not go away or vision changes; severe swelling, redness or pain in a leg or arm in the first 6 weeks; trouble breathing or chest pain; overwhelming tiredness that sleep does not relieve or that makes it impossible to care for herself or the baby; and thoughts of harming herself or her baby. A woman with any of these should seek medical care immediately and say that she recently gave birth.",
+    "english_heading": "Warning signs for the mother in the year after birth"
+  },
+  {
+    "id": "own-alcohol-1-sw",
+    "topic": "alcohol-pregnancy",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Pombe wakati wa ujauzito, ikiwa ni pamoja na kunywa kabla ya kujua kuhusu ujauzito",
+    "text": "CDC inasema hakuna kiasi cha pombe kinachojulikana kuwa salama wakati wa ujauzito na hakuna wakati salama wa kuinywa, na kwamba hili linahusu kila aina ya pombe, ikiwa ni pamoja na divai, bia na pombe kali. Pombe wakati wa ujauzito inahusishwa na mimba kuharibika, kujifungua mapema, mtoto kufia tumboni, na matatizo ya maisha yote kwa mtoto (fetal alcohol spectrum disorders), na haiwezekani kujua ni watoto gani watakaoathirika. CDC inasema pombe inaweza kusababisha matatizo hata kabla mwanamke hajajua kuwa ni mjamzito, kwamba kuacha mara anapojua ndiyo hatua muhimu zaidi, na kwamba haujachelewa kamwe kuacha. Huduma ya afya ya Australia inasema athari ya kunywa pombe kidogo kabla ya ujauzito haijaeleweka kikamilifu, kwa hiyo haitoi uhakikisho wowote wa upande mmoja au mwingine. Mwanamke anapaswa kuacha kunywa pombe kabisa, aendelee kuhudhuria kliniki ya wajawazito na amwambie mhudumu wa afya kuhusu pombe aliyokunywa. Akipata ugumu wa kuacha, amwombe mhudumu wa afya msaada. Mwanamke aliyekunywa pombe kabla ya kujua kuwa ni mjamzito hahitaji kwenda hospitalini kama dharura kwa sababu hiyo peke yake.",
+    "source": "US CDC, About Alcohol Use During Pregnancy; Better Health Channel (Victoria, Australia), Alcohol and pregnancy",
+    "source_urls": [
+      "https://www.cdc.gov/alcohol-pregnancy/about/index.html",
+      "https://www.betterhealth.vic.gov.au/health/healthyliving/alcohol-and-pregnancy"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-alcohol-1",
+    "english_text": "The CDC says there is no known safe amount of alcohol in pregnancy and no safe time to drink it, and that this applies to every type, including wine, beer and spirits. Alcohol in pregnancy is linked to miscarriage, early birth, stillbirth, and lifelong problems in the child (fetal alcohol spectrum disorders), and it is impossible to know which babies will be affected. The CDC says alcohol can cause problems before a woman knows she is pregnant, that stopping once she knows is the most important step, and that it is never too late to stop. An Australian health service says the effect of low-level drinking before pregnancy is not fully understood, so it does not offer reassurance either way. A woman should stop drinking completely, keep her antenatal visits and tell the health worker about the alcohol she had. If she finds it hard to stop, she should ask the health worker for help. A woman who drank before she knew she was pregnant does not need to go to hospital as an emergency because of that alone.",
+    "english_heading": "Alcohol in pregnancy, including drinking before knowing about the pregnancy"
+  },
+  {
+    "id": "own-child-danger-1-sw",
+    "topic": "child-danger-signs",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Ishara za hatari kwa mtoto wa miezi 2 hadi miaka 5",
+    "text": "Mwongozo wa WHO/UNICEF kwa wahudumu wa afya ya jamii unasema mtoto mwenye ishara yoyote kati ya hizi za hatari lazima apelekwe haraka kituo cha afya: degedege; kushindwa kunywa au kula; kutapika kila kitu; kifua kuingia ndani wakati wa kupumua (chest indrawing); usingizi usio wa kawaida au kupoteza fahamu; uvimbe wa miguu yote miwili; kikohozi au kuhara kwa siku 14 au zaidi; damu kwenye kinyesi; homa kwa siku 7 au zaidi; au mtoto mwenye VVU ambaye ana ugonjwa mwingine wowote. Kumbuka kwamba ishara hizi zinamhusu mtoto na si wasiwasi wa mama: mtoto anayecheza, anayekula na kupumua kawaida hana ishara hizi.",
+    "source": "WHO/UNICEF, Caring for the sick child in the community, chart booklet manual (2014 adaptation for high HIV or TB settings)",
+    "source_urls": [
+      "https://www.childhealthtaskforce.org/sites/default/files/2019-06/Caring%20for%20Sick%20Child%20in%20the%20Community%20CHW%20Chart%20Booklet%28WHO%2CUNICEF%2C2014%29.pdf"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-danger-1",
+    "english_text": "The WHO/UNICEF guide for community health workers says a child with any of these danger signs must be sent urgently to a health facility: convulsions; unable to drink or feed; vomiting everything; chest indrawing; unusual sleepiness or being unconscious; swelling of both feet; cough or diarrhoea for 14 days or more; blood in the stool; fever for 7 days or more; or a child with HIV who has any other illness. Note that these signs describe the child and not the mother's worry: a child who is playful, feeding and breathing normally does not have these signs.",
+    "english_heading": "Danger signs in a child aged 2 months to 5 years"
+  },
+  {
+    "id": "own-child-diarrhoea-1-sw",
+    "topic": "child-diarrhoea",
+    "intent": "CHILD_HEALTH",
+    "urgency": "routine",
+    "heading": "Kuhara kwa mtoto: ORS, chakula na zinki",
+    "text": "Mwongozo wa WHO/UNICEF unafafanua kuhara kama kinyesi laini cha maji mara tatu au zaidi kwa saa 24. Kutengeneza mmumunyo wa chumvi na sukari (ORS), changanya pakiti moja na lita moja ya maji safi na umpe mtoto kwa funda ndogo mara kwa mara, kiasi anachotaka na angalau nusu kikombe baada ya kila kinyesi cha maji. ORS iliyochanganywa isihifadhiwe kwa zaidi ya saa 24. Mtoto aendelee kula. Mtoto anayenyonya anapaswa kunyonya mara nyingi zaidi na kwa muda mrefu zaidi, na apewe ORS pamoja na maziwa ya mama, hata kama ananyonya maziwa ya mama peke yake. Mhudumu wa afya pia humpa zinki mara moja kwa siku kwa siku 10, kiasi kikitegemea umri wa mtoto. Mtoto arudishwe kituo cha afya ikiwa hawezi kunywa au kula, anazidi kuwa mgonjwa, au kuna damu kwenye kinyesi.",
+    "source": "WHO/UNICEF, Caring for the sick child in the community, chart booklet manual (2014 adaptation for high HIV or TB settings)",
+    "source_urls": [
+      "https://www.childhealthtaskforce.org/sites/default/files/2019-06/Caring%20for%20Sick%20Child%20in%20the%20Community%20CHW%20Chart%20Booklet%28WHO%2CUNICEF%2C2014%29.pdf"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-diarrhoea-1",
+    "english_text": "The WHO/UNICEF guide defines diarrhoea as three or more loose stools in 24 hours. To make oral rehydration solution (ORS), mix one packet with one litre of clean water and give it in frequent small sips, as much as the child wants and at least half a cup after each loose stool. Mixed ORS should not be kept for more than 24 hours. The child should keep feeding. A breastfed child should breastfeed more often and for longer, and gets ORS in addition to breast milk, even if exclusively breastfed. A health worker also gives zinc once a day for 10 days, with the amount depending on the child's age. The child should be taken back to the health facility if he cannot drink or feed, becomes sicker, or has blood in the stool.",
+    "english_heading": "Diarrhoea in a child: ORS, feeding and zinc"
+  },
+  {
+    "id": "own-child-diarrhoea-2-sw",
+    "topic": "child-diarrhoea",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Kuhara kunakohitaji kituo cha afya",
+    "text": "Mtoto anayeharisha anapaswa kupelekwa kituo cha afya ikiwa kuhara kumedumu siku 14 au zaidi, kuna damu kwenye kinyesi, mtoto hawezi kunywa au kula, anatapika kila kitu, ana usingizi usio wa kawaida, ana degedege, au anazidi kuwa mgonjwa. ORS itolewe njiani.",
+    "source": "WHO/UNICEF, Caring for the sick child in the community, chart booklet manual (2014 adaptation for high HIV or TB settings)",
+    "source_urls": [
+      "https://www.childhealthtaskforce.org/sites/default/files/2019-06/Caring%20for%20Sick%20Child%20in%20the%20Community%20CHW%20Chart%20Booklet%28WHO%2CUNICEF%2C2014%29.pdf"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-diarrhoea-2",
+    "english_text": "A child with diarrhoea should be taken to a health facility if the diarrhoea has lasted 14 days or more, there is blood in the stool, the child cannot drink or feed, vomits everything, is unusually sleepy, has convulsions, or is getting sicker. ORS should be given on the way.",
+    "english_heading": "Diarrhoea that needs a health facility"
+  },
+  {
+    "id": "own-child-breath-1-sw",
+    "topic": "child-cough-breathing",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Kikohozi pamoja na kupumua haraka au kwa shida",
+    "text": "Mwongozo wa WHO/UNICEF unahesabu kupumua kuwa haraka mtoto wa miezi 2 hadi 12 anapovuta pumzi mara 50 au zaidi kwa dakika, na mtoto wa miezi 12 hadi miaka 5 mara 40 au zaidi. Kupumua haraka au kifua kuingia ndani hutambuliwa kama nimonia inayowezekana, inayohitaji kiuavijasumu kutoka kwa mhudumu wa afya. Kifua kuingia ndani, usingizi usio wa kawaida, au kikohozi cha siku 14 au zaidi ni ishara za hatari zinazohitaji kupelekwa haraka. Pumzi huhesabiwa kwa dakika nzima mtoto akiwa ametulia.",
+    "source": "WHO/UNICEF, Caring for the sick child in the community, chart booklet manual (2014 adaptation for high HIV or TB settings)",
+    "source_urls": [
+      "https://www.childhealthtaskforce.org/sites/default/files/2019-06/Caring%20for%20Sick%20Child%20in%20the%20Community%20CHW%20Chart%20Booklet%28WHO%2CUNICEF%2C2014%29.pdf"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-breath-1",
+    "english_text": "The WHO/UNICEF guide counts breathing as fast when a child aged 2 to 12 months takes 50 or more breaths in a minute, and a child aged 12 months to 5 years takes 40 or more. Fast breathing or chest indrawing is treated as possible pneumonia, which needs an antibiotic from a health worker. Chest indrawing, unusual sleepiness, or a cough lasting 14 days or more are danger signs needing urgent referral. The breaths are counted for a full minute while the child is calm.",
+    "english_heading": "Cough with fast or difficult breathing"
+  },
+  {
+    "id": "own-child-fever-1-sw",
+    "topic": "child-fever-malaria",
+    "intent": "CHILD_HEALTH",
+    "urgency": "urgent",
+    "heading": "Homa kwa mtoto: kipimo cha malaria na ishara za hatari",
+    "text": "Mwongozo wa WHO/UNICEF unasema kwamba mtoto mwenye homa ya chini ya siku 7 katika eneo lenye malaria anapaswa kupimwa malaria kwa kipimo cha haraka, na mtoto mwenye kipimo chanya hupewa artemether-lumefantrine na mhudumu wa afya. Mtoto mwenye homa na ishara ya hatari kama degedege au kushindwa kunywa lazima apelekwe haraka, na homa ya siku 7 au zaidi ni ishara ya hatari yenyewe. Mtoto mwenye homa anapaswa kupelekwa kituo cha afya siku hiyo hiyo kwa kipimo.",
+    "source": "WHO/UNICEF, Caring for the sick child in the community, chart booklet manual (2014 adaptation for high HIV or TB settings)",
+    "source_urls": [
+      "https://www.childhealthtaskforce.org/sites/default/files/2019-06/Caring%20for%20Sick%20Child%20in%20the%20Community%20CHW%20Chart%20Booklet%28WHO%2CUNICEF%2C2014%29.pdf"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-fever-1",
+    "english_text": "The WHO/UNICEF guide says that a child with a fever of less than 7 days in a malaria area should have a rapid malaria test, and a child with a positive test is given artemether-lumefantrine by a health worker. A child with fever and a danger sign such as convulsions or being unable to drink must be referred urgently, and fever lasting 7 days or more is itself a danger sign. A child with fever should be taken to a health facility the same day for a test.",
+    "english_heading": "Fever in a child: malaria test and danger signs"
+  },
+  {
+    "id": "own-child-rash-1-sw",
+    "topic": "child-rash",
+    "intent": "CHILD_HEALTH",
+    "urgency": "routine",
+    "heading": "Upele wenye muwasho na ngozi kavu kwa mtoto mchanga, kwa mfano shingoni",
+    "text": "Ukurutu (eczema) husababisha ngozi kavu, nyekundu na yenye muwasho, na unaweza kuwapata watoto wachanga, ikiwa ni pamoja na wa siku chache. Ngozi inaweza kuonekana kavu, iliyopasuka na yenye maumivu, kama upele, na inaweza kuwa vigumu kuiona kwenye ngozi nyeusi, ambapo inaweza kuonekana kahawia iliyokolea, zambarau au kijivu. Mara nyingi hupatikana usoni na kwenye mikunjo ya shingo, viwiko na nyuma ya magoti. Alama za kujikuna na kutoka damu zinaweza kutokea. Huduma za afya zinashauri kupaka mafuta ya kulainisha ngozi angalau mara tatu au nne kwa siku, kuoga kwa muda mfupi kwa maji vuguvugu, kukausha ngozi kwa kuipapasa badala ya kuisugua, kukata kucha fupi, kumvalisha mtoto nguo nyepesi za pamba, na kutumia tu krimu iliyopendekezwa na mhudumu wa afya. Vipele vingi vya watoto wachanga vyenye muwasho ni ukurutu, lakini ni mhudumu wa afya tu anayeweza kusema upele ni nini.",
+    "source": "HSE Ireland, Eczema in babies and children",
+    "source_urls": [
+      "https://www.hse.ie/conditions/eczema-babies-children/"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-rash-1",
+    "english_text": "Eczema causes dry, red, itchy skin and can affect babies, including newborns. The skin may look dry, cracked and sore, like a rash, and it can be hard to see on darker skin, where it can look dark brown, purple or grey. It is often found on the face and in the creases of the neck, elbows and backs of the knees. Scratch marks and bleeding may occur. Health services advise moisturising the skin at least three or four times a day, short lukewarm baths, patting the skin dry instead of rubbing it, keeping fingernails short, dressing the child in cool cotton, and using only a cream recommended by a health worker. Many itchy rashes in babies are eczema, but only a health worker can say what a rash is.",
+    "english_heading": "Itchy dry rash in a baby, for example around the neck"
+  },
+  {
+    "id": "own-child-rash-2-sw",
+    "topic": "child-rash",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Upele unaohitaji mhudumu wa afya",
+    "text": "Upele wa mtoto mchanga unapaswa kuonwa na mhudumu wa afya ikiwa ngozi ina sehemu zinazotoa maji, zenye ukoko au zilizochanika, ikiwa eneo linalozunguka linaonekana jekundu au lina joto, jambo linaloweza kumaanisha kuna maambukizi, au ikiwa haipati nafuu baada ya siku 2 hadi 3 za matibabu ya mara kwa mara. Mtoto mchanga mwenye upele ambaye pia ana homa, hanyonyi vizuri au ana usingizi usio wa kawaida anapaswa kupelekwa kituo cha afya mara moja.",
+    "source": "HSE Ireland, Eczema in babies and children; WHO/UNICEF, Caring for the sick child in the community, chart booklet manual (2014 adaptation for high HIV or TB settings)",
+    "source_urls": [
+      "https://www.hse.ie/conditions/eczema-babies-children/",
+      "https://www.childhealthtaskforce.org/sites/default/files/2019-06/Caring%20for%20Sick%20Child%20in%20the%20Community%20CHW%20Chart%20Booklet%28WHO%2CUNICEF%2C2014%29.pdf"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-rash-2",
+    "english_text": "A baby's rash should be seen by a health worker if the skin has oozing, crusted or broken areas, if the area around it looks red or feels hot, which can mean it is infected, or if it is not getting better after 2 to 3 days of regular treatment. A baby with a rash who also has a fever, is feeding poorly or is unusually sleepy should be taken to a health facility immediately.",
+    "english_heading": "Rash that needs a health worker"
+  },
+  {
+    "id": "own-child-malnut-1-sw",
+    "topic": "child-malnutrition",
+    "intent": "CHILD_HEALTH",
+    "urgency": "urgent",
+    "heading": "Ukuaji hafifu na ishara za utapiamlo (miezi 6 hadi miaka 5)",
+    "text": "Mwongozo wa WHO/UNICEF hutumia utepe wa rangi unaozungushwa katikati ya mkono wa juu (MUAC) kwa watoto wa miezi 6 hadi miaka 5. Rangi nyekundu ni ishara ya hatari inayohitaji kupelekwa haraka. Rangi ya njano inamaanisha mtoto anahitaji ushauri wa ulishaji, au mpango wa ulishaji wa nyongeza ikiwa upo, na kupelekwa haraka ikiwa mtoto pia ana VVU. Uvimbe wa miguu yote miwili pia ni ishara ya hatari. Mama mwenye wasiwasi kwamba mtoto wake ni mwembamba au hakui anapaswa kumpeleka kliniki apimwe.",
+    "source": "WHO/UNICEF, Caring for the sick child in the community, chart booklet manual (2014 adaptation for high HIV or TB settings)",
+    "source_urls": [
+      "https://www.childhealthtaskforce.org/sites/default/files/2019-06/Caring%20for%20Sick%20Child%20in%20the%20Community%20CHW%20Chart%20Booklet%28WHO%2CUNICEF%2C2014%29.pdf"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-malnut-1",
+    "english_text": "The WHO/UNICEF guide uses a coloured tape around the middle of the upper arm (MUAC) for children aged 6 months to 5 years. A red reading is a danger sign needing urgent referral. A yellow reading means the child needs feeding advice, or a supplementary feeding programme if one is available, and urgent referral if the child also has HIV. Swelling of both feet is also a danger sign. A mother who is worried that her child is thin or not growing should take the child to a clinic to be measured.",
+    "english_heading": "Poor growth and malnutrition signs (6 months to 5 years)"
+  },
+  {
+    "id": "own-move-2-sw",
+    "topic": "reduced-movement",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Kuhesabu mateke na kuulizwa kuhusu misogeo ya mtoto",
+    "text": "WHO haipendekezi kwamba kila mwanamke mjamzito ahesabu mateke ya mtoto wake kila siku, kwa mfano kwa chati ya mateke, isipokuwa katika tafiti za utafiti. Lakini wanawake wajawazito wenye afya wanapaswa kujua kwamba misogeo ya mtoto ni muhimu katika miezi mitatu ya mwisho ya ujauzito, na wanapaswa kuripoti misogeo ikipungua. Katika kila ziara ya kliniki ya wajawazito, muuguzi au mkunga anapaswa kuuliza kuhusu misogeo ya mtoto. Mwanamke anayehisi mtoto anasogea kidogo anahitaji ufuatiliaji na ukaguzi zaidi. Mwanamke anayegundua kwamba mtoto wake anasogea kidogo kuliko kawaida anapaswa kwenda kituo cha afya siku hiyo hiyo.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-move-2",
+    "english_text": "WHO does not recommend that every pregnant woman counts her baby's kicks every day, for example with a kick chart, except in research studies. But healthy pregnant women should know that the baby's movements matter in the last three months of pregnancy, and should report reduced movements. At each antenatal visit the nurse or midwife should ask about the baby's movements. A woman who feels the baby moving less needs more monitoring and checks. A woman who notices that her baby is moving less than usual should go to a health facility the same day.",
+    "english_heading": "Counting kicks and asking about the baby's movements"
+  },
+  {
+    "id": "own-anaemia-3-sw",
+    "topic": "anaemia-iron",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Upungufu wa damu wakati wa ujauzito: vipimo na matibabu",
+    "text": "Upungufu wa damu wakati wa ujauzito unamaanisha kiwango cha hemoglobini (damu) chini ya 110 g/L. WHO inapendekeza kipimo kamili cha damu (full blood count) kuutambua, au pale ambapo hakipatikani, kipimo kwa haemoglobinometer. Mwanamke aliyegunduliwa kuwa na upungufu wa damu hupewa dozi kubwa zaidi ya madini ya chuma, miligramu 120 za madini ya chuma pamoja na mikrogramu 400 za asidi ya foliki kila siku, hadi hemoglobini yake irudi kawaida (110 g/L au zaidi), kisha huendelea na dozi ya kawaida ya kila siku ili upungufu wa damu usirudi. Vidonge vya kalsiamu na vya madini ya chuma vinapaswa kumezwa kwa tofauti ya saa kadhaa, na dawa za kupunguza kiungulia (antacids) zisimezwe ndani ya saa mbili za kumeza vidonge vya madini ya chuma. Baada ya kujifungua, madini ya chuma pamoja na asidi ya foliki yanaweza kutolewa kwa wiki 6 hadi 12 katika maeneo ambapo upungufu wa damu wakati wa ujauzito ni tatizo la afya ya umma. WHO inataja visababishi vya upungufu wa damu kuwa ni ukosefu wa madini ya chuma na virutubisho vingine, uvimbe mwilini (inflammation), maambukizi, kutokwa na damu kutoka kwenye mfuko wa uzazi na matatizo ya damu ya kurithi. Mwanamke ambaye vidonge vinamsumbua tumbo amwambie muuguzi badala ya kuacha.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care; WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022); WHO, Accelerating anaemia reduction: a comprehensive framework for action, summary report (WHO, 2023)",
+    "source_urls": [
+      "",
+      "",
+      "https://apps.who.int/iris/handle/10665/367661"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-anaemia-3",
+    "english_text": "Anaemia in pregnancy means a haemoglobin (blood) level below 110 g/L. WHO recommends a full blood count to diagnose it, or where that is not available, a test with a haemoglobinometer. A woman found to have anaemia takes a higher dose of iron, 120 mg of elemental iron with 400 micrograms of folic acid every day, until her haemoglobin returns to normal (110 g/L or more), and then continues the usual daily dose to stop the anaemia coming back. Calcium and iron tablets should be taken several hours apart, and antacids should not be taken within two hours of iron tablets. After birth, iron with folic acid may be given for 6 to 12 weeks in places where anaemia in pregnancy is a public-health concern. WHO lists the causes of anaemia as lack of iron and other nutrients, inflammation, infection, bleeding from the womb and inherited blood disorders. A woman whose tablets upset her stomach should tell the nurse instead of stopping.",
+    "english_heading": "Anaemia in pregnancy: testing and treatment"
+  },
+  {
+    "id": "own-calcium-1-sw",
+    "topic": "high-bp-headache",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Kuzuia pre-eclampsia: kalsiamu na aspirini",
+    "text": "Pale ambapo chakula cha watu kina kalsiamu kidogo, WHO inapendekeza wanawake wajawazito wameze gramu 1.5 hadi 2.0 za kalsiamu kwa siku ili kupunguza hatari ya pre-eclampsia, zikigawanywa katika dozi tatu zinazomezwa pamoja na chakula, na kwamba vyakula vya kienyeji vyenye kalsiamu nyingi vihimizwe. Vidonge vya kalsiamu na vya madini ya chuma vinapaswa kumezwa kwa tofauti ya saa kadhaa. Kwa wanawake walio katika hatari kubwa ya pre-eclampsia, kwa mfano waliowahi kuipata, au wenye kisukari, shinikizo la damu la muda mrefu, ugonjwa wa figo, ugonjwa wa kinga ya mwili au ujauzito wa watoto wengi (mapacha), WHO inapendekeza aspirini ya kiwango cha chini (miligramu 75 kwa siku) ianzishwe kabla ya wiki 20. WHO haipendekezi kupumzika kitandani nyumbani, kupunguza chumvi, au vidonge vya kutoa maji mwilini (diuretics) ili kuzuia pre-eclampsia. Dawa hizi hutolewa na mhudumu wa afya, na mwanamke asizianze mwenyewe.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), sections 1.5.5 calcium and 2.2.1 pre-eclampsia",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-calcium-1",
+    "english_text": "Where people's diet is low in calcium, WHO recommends that pregnant women take 1.5 to 2.0 g of calcium a day to lower the risk of pre-eclampsia, divided into three doses taken with meals, and that calcium-rich local foods are encouraged. Calcium and iron tablets should be taken several hours apart. For women at high risk of pre-eclampsia, for example those who had it before, or who have diabetes, long-standing high blood pressure, kidney disease, an autoimmune disease or a multiple pregnancy, WHO recommends low-dose aspirin (75 mg a day) started before 20 weeks. WHO does not recommend bed rest at home, cutting down salt, or water tablets (diuretics) to prevent pre-eclampsia. These medicines are given by a health worker, and a woman should not start them on her own.",
+    "english_heading": "Preventing pre-eclampsia: calcium and aspirin"
+  },
+  {
+    "id": "own-malaria-1-sw",
+    "topic": "fever-pregnancy",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Kuzuia na kutibu malaria wakati wa ujauzito",
+    "text": "Katika maeneo ya Afrika ambapo malaria ni ya kawaida, WHO inapendekeza wanawake wote wajawazito wapewe dawa ya kuzuia malaria, sulfadoxine-pyrimethamine (IPTp-SP). Dozi huanza katika miezi mitatu ya pili ya ujauzito, hutolewa kwa tofauti ya angalau mwezi mmoja, na lengo ni angalau dozi tatu. WHO pia inapendekeza kulala ndani ya chandarua kilichotiwa dawa ya kuua wadudu, na kupima na kutibu malaria haraka. Dozi kubwa za asidi ya foliki (miligramu 5 kwa siku au zaidi) zinaweza kufanya dawa hiyo ifanye kazi vibaya, kwa hiyo dozi ya kawaida ya ujauzito ni miligramu 0.4 kwa siku. Kwa malaria ya falciparum isiyo kali katika miezi mitatu ya kwanza ya ujauzito, WHO inapendekeza siku 7 za quinine pamoja na clindamycin. Mwanamke mjamzito mwenye homa anapaswa kwenda kituo cha afya kupimwa.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-malaria-1",
+    "english_text": "In areas of Africa where malaria is common, WHO recommends that all pregnant women receive a preventive malaria medicine, sulfadoxine-pyrimethamine (IPTp-SP). The doses start in the second trimester, are given at least one month apart, and the aim is at least three doses. WHO also recommends sleeping under an insecticide-treated net, and quick testing and treatment of malaria. High doses of folic acid (5 mg a day or more) may make the medicine work less well, so the usual pregnancy dose is 0.4 mg a day. For uncomplicated falciparum malaria in the first three months of pregnancy, WHO recommends 7 days of quinine with clindamycin. A pregnant woman with a fever should go to a health facility to be tested.",
+    "english_heading": "Malaria prevention and treatment in pregnancy"
+  },
+  {
+    "id": "own-heartburn-1-sw",
+    "topic": "heartburn",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Kiungulia wakati wa ujauzito",
+    "text": "WHO inapendekeza ushauri kuhusu chakula na mazoea ya kila siku ili kuzuia na kupunguza kiungulia wakati wa ujauzito: epuka milo mikubwa yenye mafuta mengi na pombe, acha kuvuta sigara, na inua kichwa cha kitanda unapolala. Dawa za kupunguza kiungulia (antacids) zinaweza kutolewa dalili zikisumbua na hazipungui kwa mabadiliko haya, na haziwezekani kusababisha madhara zikitumiwa kwa dozi zinazopendekezwa. Antacids zisimezwe ndani ya saa mbili za kumeza vidonge vya madini ya chuma na asidi ya foliki. Mwanamke mwenye kiungulia kinachosumbua amwambie muuguzi au mkunga.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-heartburn-1",
+    "english_text": "WHO recommends advice on food and daily habits to prevent and relieve heartburn in pregnancy: avoid large, fatty meals and alcohol, stop smoking, and raise the head of the bed when sleeping. Antacid medicines can be offered when the symptoms are troublesome and not relieved by these changes, and they are probably unlikely to cause harm at the recommended doses. Antacids should not be taken within two hours of iron and folic acid tablets. A woman with troublesome heartburn should tell her nurse or midwife.",
+    "english_heading": "Heartburn in pregnancy"
+  },
+  {
+    "id": "own-cramps-1-sw",
+    "topic": "leg-cramps",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Kukakamaa kwa misuli ya miguu wakati wa ujauzito",
+    "text": "Kukakamaa kwa misuli ya miguu ni jambo la kawaida wakati wa ujauzito. WHO inasema magnesiamu, kalsiamu au njia zisizo za dawa zinaweza kutumika kupunguza hali hiyo, kulingana na anachopendelea mwanamke na kinachopatikana. Tafiti alizopitia WHO hazikupata ushahidi kama kunyoosha misuli, kupumzika, joto, kuvuta mguu juu au kusugua misuli kunasaidia. Kukakamaa kwa misuli ni tofauti na maumivu yenye uvimbe, joto au wekundu katika mguu mmoja, ambayo yanahitaji huduma ya haraka (tazama ishara za hatari).",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-cramps-1",
+    "english_text": "Leg cramps are common in pregnancy. WHO says magnesium, calcium or non-drug options can be used to relieve them, depending on the woman's preference and what is available. The studies WHO reviewed found no evidence on whether stretching, relaxation, heat, pulling the foot upward or massage help. Cramps are different from pain with swelling, warmth or redness in one leg, which needs urgent care (see the warning signs).",
+    "english_heading": "Leg cramps in pregnancy"
+  },
+  {
+    "id": "own-constipation-1-sw",
+    "topic": "constipation",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Kufunga choo wakati wa ujauzito",
+    "text": "Kufunga choo ni jambo la kawaida wakati wa ujauzito. WHO inashauri kunywa maji ya kutosha na kula nyuzinyuzi (fibre), zinazopatikana kwenye mboga, karanga, matunda na nafaka zisizokobolewa. Hili lisiposaidia, pumba za ngano au nyongeza nyingine za nyuzinyuzi zinaweza kutumika. Kwa kufunga choo kunakosumbua ambako hakupungui kwa njia hizi, dawa za kulainisha choo zinazofyonzwa kidogo zinaweza kutumika mara kwa mara, kwa mwongozo wa mhudumu wa afya.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-constipation-1",
+    "english_text": "Constipation is common in pregnancy. WHO advises drinking enough water and eating fibre, which is found in vegetables, nuts, fruit and whole grains. If this does not help, wheat bran or other fibre supplements can be used. For troublesome constipation that these do not relieve, poorly absorbed laxatives can be used from time to time, under the guidance of a health worker.",
+    "english_heading": "Constipation in pregnancy"
+  },
+  {
+    "id": "own-exercise-1-sw",
+    "topic": "exercise-work",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Mazoezi na shughuli za mwili wakati wa ujauzito na baada ya kujifungua",
+    "text": "WHO inapendekeza wanawake wote wajawazito na waliojifungua wasio na sababu ya kiafya inayowazuia wafanye shughuli za mwili mara kwa mara: angalau dakika 150 za mazoezi ya wastani ya aerobiki kwa wiki, mchanganyiko wa mazoezi ya aerobiki na ya kuimarisha misuli, na kunyoosha mwili taratibu. Wanawake waliokuwa wakifanya mazoezi makali kabla ya ujauzito wanaweza kuendelea nayo. Wanawake wapunguze muda wa kukaa, na kubadilisha kukaa kwa shughuli ya kiwango chochote, hata nyepesi, kunasaidia. Wanawake wachague shughuli zenye hatari ndogo ya kuanguka au kumjeruhi mtoto. Mazoezi ya mara kwa mara pia husaidia kuzuia maumivu ya sehemu ya chini ya mgongo na nyonga, lakini yanaweza kuzidisha maumivu ya nyonga yanayotokana na symphysis pubis dysfunction. Mwanamke mwenye tatizo la kiafya au la ujauzito amwulize muuguzi kabla ya kuanza.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), sections 1.6.7 physical activity, 1.6.8 substance use, 1.6.9 tobacco; WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care",
+    "source_urls": [
+      "",
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-exercise-1",
+    "english_text": "WHO recommends that all pregnant and postpartum women who have no medical reason against it do regular physical activity: at least 150 minutes of moderate-intensity aerobic activity a week, a mix of aerobic and muscle-strengthening activities, and gentle stretching. Women who did vigorous activity before pregnancy can continue it. Women should limit the time they spend sitting, and replacing sitting with activity of any intensity, even light, helps. Women should choose activities with little risk of falling or injury to the baby. Regular exercise also helps prevent low back and pelvic pain, but it may make pelvic pain from symphysis pubis dysfunction worse. A woman with a medical or pregnancy problem should ask her nurse before starting.",
+    "english_heading": "Exercise and physical activity in pregnancy and after birth"
+  },
+  {
+    "id": "own-caffeine-1-sw",
+    "topic": "eating-well",
+    "intent": "NUTRITION",
+    "urgency": "routine",
+    "heading": "Kahawa, chai na kafeini wakati wa ujauzito",
+    "text": "WHO inasema wanawake wanaotumia kafeini nyingi (zaidi ya miligramu 300 kwa siku) wapunguze, kwa sababu kiwango kikubwa kinahusishwa uwezekano mkubwa na hatari ya kupoteza mimba na mtoto kuzaliwa na uzito mdogo. Kafeini hupatikana kwenye chai, kahawa, vinywaji baridi vya soda, chokoleti, kokwa za kola na baadhi ya dawa zinazonunuliwa bila cheti cha daktari. Kikombe cha kahawa ya papo hapo kina takriban miligramu 60, baadhi ya kahawa zilizochemshwa zina zaidi ya miligramu 150 kwa kikombe, na chai nyeusi au ya kijani na vinywaji vya cola kwa kawaida vina chini ya miligramu 50 kwa mililita 250.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-caffeine-1",
+    "english_text": "WHO says women who take a lot of caffeine (more than 300 mg a day) should cut down, because a high intake is probably linked to a higher risk of pregnancy loss and low birth weight. Caffeine is found in tea, coffee, soft drinks, chocolate, kola nuts and some medicines bought without a prescription. A cup of instant coffee contains about 60 mg, some brewed coffees contain more than 150 mg a serving, and black or green tea and colas usually contain less than 50 mg per 250 mL.",
+    "english_heading": "Coffee, tea and caffeine in pregnancy"
+  },
+  {
+    "id": "own-visits-1-sw",
+    "topic": "antenatal-visits",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Ziara za kliniki ya wajawazito, kitabu cha kliniki na ultrasound",
+    "text": "WHO inapendekeza huduma ya kliniki ya wajawazito yenye angalau mikutano minane na mhudumu wa afya, kwa sababu hii hupunguza idadi ya watoto wanaokufa karibu na wakati wa kuzaliwa. WHO pia inapendekeza kila mwanamke mjamzito abebe kumbukumbu zake mwenyewe (kitabu cha kliniki) wakati wa ujauzito, ili kuboresha mwendelezo wa huduma. Skani moja ya ultrasound kabla ya wiki 24 inapendekezwa ili kukadiria ujauzito una umri gani na kugundua mapacha au matatizo ya mtoto. Katika kila ziara mhudumu wa afya anapaswa kuuliza kuhusu matumizi ya pombe, tumbaku na vitu vingine ya mwanamke, na kuhusu misogeo ya mtoto. Mwanamke aulize kliniki yake tarehe za ziara na ahudhurie kila ziara.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.1.1 antenatal care; WHO recommendations on maternal health, 2nd edition (WHO, 2025), sections 1.6.7 physical activity, 1.6.8 substance use, 1.6.9 tobacco",
+    "source_urls": [
+      "",
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-visits-1",
+    "english_text": "WHO recommends antenatal care with at least eight contacts with a health worker, because this reduces the number of babies who die around the time of birth. WHO also recommends that each pregnant woman keeps her own case notes (clinic book) during pregnancy, to improve continuity of care. One ultrasound scan before 24 weeks is recommended to estimate how far along the pregnancy is and to find twins or problems with the baby. At each visit the health worker should ask about the woman's alcohol, tobacco and other substance use, and about the baby's movements. A woman should ask her clinic for her visit dates and keep every visit.",
+    "english_heading": "Antenatal visits, clinic book and ultrasound"
+  },
+  {
+    "id": "own-substance-1-sw",
+    "topic": "alcohol-pregnancy",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Kuulizwa kuhusu pombe, tumbaku na vitu vingine",
+    "text": "WHO inapendekeza wahudumu wa afya wamwulize kila mwanamke mjamzito kuhusu pombe na vitu vingine, vya zamani na vya sasa, mapema iwezekanavyo na katika kila ziara, wamshauri kuhusu hatari kwake na kwa mtoto wake, na wawe tayari kumsaidia au kumpeleka kwingine kwa msaada. Baadhi ya wanawake hushiriki taarifa nyeti tu baada ya kujenga imani, ndiyo maana swali hurudiwa. Vivyo hivyo kwa tumbaku: uvutaji wote wa sigara na tumbaku isiyovutwa, kuvuta moshi wa wengine nyumbani, kazini na sehemu za umma, na matumizi ya tumbaku ya mume au mwenzi na wengine nyumbani huulizwa pia. Lengo la maswali ni kumsaidia, si kumhukumu.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), sections 1.6.7 physical activity, 1.6.8 substance use, 1.6.9 tobacco",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-substance-1",
+    "english_text": "WHO recommends that health workers ask every pregnant woman about alcohol and other substances, past and present, as early as possible and at every visit, advise her on the risks to herself and her baby, and be ready to help or refer her. Some women only share sensitive information once trust has been built, which is why the question is repeated. The same applies to tobacco: all smoking and smokeless tobacco, exposure to other people's smoke at home, at work and in public places, and the tobacco use of the husband or partner and others in the home are asked about. The aim of the questions is to help her, not to judge her.",
+    "english_heading": "Being asked about alcohol, tobacco and other substances"
+  },
+  {
+    "id": "own-labour-1-sw",
+    "topic": "labour",
+    "intent": "GENERAL_PRENATAL",
+    "urgency": "routine",
+    "heading": "Hatua za uchungu na unachukua muda gani",
+    "text": "WHO inaeleza sehemu mbili za hatua ya kwanza ya uchungu. Katika hatua ya kwanza ya awali (latent) kuna mikazo yenye maumivu na mlango wa kizazi (cervix) hubadilika polepole, ukifunguka hadi sentimita 5. Katika hatua ya kwanza ya kazi (active) mikazo ni ya mara kwa mara na yenye maumivu na mlango wa kizazi hufunguka haraka zaidi, kuanzia sentimita 5 hadi kufunguka kikamilifu. Hatua ya awali hudumu muda tofauti sana kati ya mwanamke mmoja na mwingine. Hatua ya kazi kwa kawaida haizidi saa 12 katika uchungu wa kwanza au saa 10 katika uchungu wa baadaye, na muda wa kawaida (median) ni takriban saa 4 katika uchungu wa kwanza na saa 3 katika wa baadaye. Uchungu mrefu si sababu pekee ya mhudumu wa afya kuingilia kati. WHO inapendekeza kila mwanamke aweze kuwa na mwandani wa kuchagua mwenyewe katika uchungu wote na kujifungua. Mwanamke aliye karibu na mwisho wa ujauzito aulize kliniki yake wakati wa kufika. Maji kuvunjika, kutokwa na damu, au mtoto kusogea kidogo ni sababu za kwenda kituo cha afya mara moja.",
+    "source": "WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.2.1 intrapartum care",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-labour-1",
+    "english_text": "WHO describes two parts of the first stage of labour. In the latent first stage there are painful contractions and the neck of the womb (cervix) changes slowly, opening up to 5 cm. In the active first stage the contractions are regular and painful and the cervix opens faster, from 5 cm to full opening. How long the latent stage lasts varies widely from one woman to another. The active stage usually does not go beyond 12 hours in a first labour or 10 hours in later labours, and the typical (median) length is about 4 hours in a first labour and 3 hours in later ones. A long labour is not by itself a reason for the health worker to intervene. WHO recommends that every woman can have a companion of her choice with her throughout labour and birth. A woman near the end of pregnancy should ask her clinic when to come in. Waters breaking, bleeding, or the baby moving less are reasons to go to the facility straight away.",
+    "english_heading": "Stages of labour and how long it lasts"
+  },
+  {
+    "id": "own-pph-2-sw",
+    "topic": "bleeding-after-birth",
+    "intent": "GENERAL_POSTNATAL",
+    "urgency": "routine",
+    "heading": "Kwa nini kutokwa na damu baada ya kujifungua ni hatari",
+    "text": "Kutokwa na damu nyingi baada ya kujifungua (postpartum haemorrhage) hufafanuliwa kwa kawaida kama kupoteza mililita 500 za damu au zaidi ndani ya saa 24 baada ya kujifungua. Ndicho chanzo kikuu cha vifo vya akina mama duniani kote, lakini kinaweza kuzuilika na kutibika. Kwa sababu hii WHO inapendekeza mama na mtoto wabaki kituo cha afya angalau saa 24 baada ya kujifungua kwa njia ya kawaida, na kwamba kutokwa na damu, uimara wa mfuko wa uzazi, joto la mwili na mapigo ya moyo vikaguliwe mara kwa mara katika saa 24 za kwanza. Mwanamke anayetokwa na damu nyingi baada ya kujifungua, akiwa nyumbani au kituoni, anapaswa kupata msaada wa matibabu mara moja.",
+    "source": "WHO, A roadmap to combat postpartum haemorrhage between 2023 and 2030 (WHO, 2023); WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      "",
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-pph-2",
+    "english_text": "Postpartum haemorrhage, or heavy bleeding after birth, is commonly defined as losing 500 ml of blood or more within 24 hours after birth. It is the leading cause of maternal death worldwide, yet it can be prevented and treated. For this reason WHO recommends that mother and baby stay at the health facility for at least 24 hours after a vaginal birth, and that bleeding, the firmness of the womb, temperature and pulse are checked regularly during the first 24 hours. A woman who is bleeding heavily after birth, at home or at the facility, should get medical help at once.",
+    "english_heading": "Why bleeding after birth is dangerous"
+  },
+  {
+    "id": "own-postnatal-1-sw",
+    "topic": "postnatal-checks",
+    "intent": "GENERAL_POSTNATAL",
+    "urgency": "routine",
+    "heading": "Mama na mtoto wanapaswa kukaguliwa lini baada ya kujifungua",
+    "text": "WHO inapendekeza angalau ukaguzi minne baada ya kujifungua kwa mama na mtoto wenye afya. Ikiwa kujifungua kulikuwa kituo cha afya, mama na mtoto wabaki hapo angalau saa 24. Ikiwa kujifungua kulikuwa nyumbani, ukaguzi wa kwanza ufanyike mapema iwezekanavyo ndani ya saa 24. Ukaguzi mwingine mitatu unapendekezwa: kati ya saa 48 na 72, kati ya siku 7 na 14, na katika wiki ya sita baada ya kujifungua. Ziara za nyumbani katika wiki ya kwanza na mhudumu stadi wa afya au mhudumu wa afya ya jamii aliyefunzwa zinapendekezwa, na pale ziara za nyumbani haziwezekani, ukaguzi kliniki. Kabla mama na mtoto kwenda nyumbani, mhudumu wa afya anapaswa kukagua hali ya mwili ya wote wawili, hali ya kihisia ya mama, ujuzi na kujiamini kwa mama na familia katika kumtunza mtoto, na hali ya nyumbani. Wanawake wanapaswa kuweza kupata huduma wakati wowote wana wasiwasi kuhusu wao wenyewe au mtoto wao. Mama mwenye wasiwasi asisubiri ziara iliyopangwa.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022); WHO Technical Consultation on Postpartum and Postnatal Care (2010)",
+    "source_urls": [
+      "",
+      "https://www.ncbi.nlm.nih.gov/books/NBK310595/"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-postnatal-1",
+    "english_text": "WHO recommends at least four postnatal checks for a healthy mother and baby. If the birth is in a health facility, mother and baby should stay there at least 24 hours. If the birth is at home, the first check should be as early as possible within 24 hours. Three more checks are recommended: between 48 and 72 hours, between 7 and 14 days, and in the sixth week after birth. Home visits in the first week by a skilled health worker or a trained community health worker are recommended, and where home visits are not possible, check-ups at the clinic. Before mother and baby go home, the health worker should check the physical wellbeing of both, the mother's emotional wellbeing, the skills and confidence of the mother and family to care for the baby, and the home situation. Women should be able to get care whenever they are worried about themselves or their baby. A mother who is worried should not wait for the scheduled visit.",
+    "english_heading": "When mother and baby should be checked after birth"
+  },
+  {
+    "id": "own-postnatal-3-sw",
+    "topic": "postnatal-checks",
+    "intent": "GENERAL_POSTNATAL",
+    "urgency": "routine",
+    "heading": "Mhudumu wa afya hukagua nini baada ya kujifungua",
+    "text": "Katika saa 24 za kwanza baada ya kujifungua, WHO inapendekeza ukaguzi wa mara kwa mara wa kutokwa na damu ukeni kwa mama, uimara na urefu wa mfuko wa uzazi, joto la mwili na mapigo ya moyo, kuanzia saa ya kwanza. Shinikizo la damu hupimwa muda mfupi baada ya kujifungua na tena ndani ya saa 6 ikiwa kipimo cha kwanza ni cha kawaida, na mkojo wa kwanza hurekodiwa ndani ya saa 6. Katika ziara za baadaye mhudumu wa afya huuliza kuhusu hali ya jumla, kukojoa na kuvuja mkojo, hali ya haja kubwa, kupona kwa jeraha lolote la perineum, maumivu ya kichwa, uchovu, maumivu ya mgongo, maumivu na usafi wa perineum, maumivu ya matiti, maumivu ya kuguswa mfuko wa uzazi na lochia (kutokwa na damu baada ya kujifungua). Mama amwambie mhudumu wa afya kuhusu lolote kati ya haya linalomsumbua.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-postnatal-3",
+    "english_text": "In the first 24 hours after birth, WHO recommends regular checks of the mother's vaginal bleeding, the firmness and height of the womb, temperature and pulse, starting in the first hour. Blood pressure is measured soon after birth and again within 6 hours if the first reading is normal, and the first passing of urine is recorded within 6 hours. At later visits the health worker asks about general wellbeing, passing urine and leaking of urine, bowel function, healing of any wound in the perineum, headache, tiredness, back pain, perineal pain and hygiene, breast pain, tenderness of the womb and the lochia (the bleeding after birth). A mother should tell the health worker about any of these that trouble her.",
+    "english_heading": "What the health worker checks after birth"
+  },
+  {
+    "id": "own-perineal-1-sw",
+    "topic": "postnatal-checks",
+    "intent": "GENERAL_POSTNATAL",
+    "urgency": "routine",
+    "heading": "Maumivu baada ya kujifungua: mishono na mikazo ya mfuko wa uzazi",
+    "text": "Kwa maumivu ya mchano au mchirizi wa perineum katika siku za kwanza baada ya kujifungua, WHO inapendekeza wanawake waweze kupewa kupoza kwa vipande vya barafu au pedi baridi, kulingana na anachopendelea. Kidonge cha maumivu kinapohitajika kwa maumivu ya perineum, paracetamol ya kumeza ndiyo chaguo la kwanza. Kwa maumivu ya mikazo ya mfuko wa uzazi baada ya kujifungua, dawa za kumeza za kupunguza uvimbe na maumivu (NSAIDs) zinaweza kutumika inapohitajika. Mwanamke amwulize mhudumu wa afya dawa gani na kiasi gani ni sahihi kwake, hasa wakati ananyonyesha. Maumivu yanayozidi, au jeraha au ute wenye harufu mbaya, vionwe na mhudumu wa afya.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-perineal-1",
+    "english_text": "For pain from a tear or cut of the perineum in the first days after birth, WHO recommends that women can be offered cooling with ice packs or cold pads, according to their preference. When a pain tablet is needed for perineal pain, paracetamol by mouth is the first choice. For cramping pains of the womb after birth, oral anti-inflammatory medicines (NSAIDs) can be used when needed. A woman should ask the health worker which medicine and how much is right for her, especially while she is breastfeeding. Pain that is getting worse, or a wound or discharge that smells bad, should be seen by a health worker.",
+    "english_heading": "Pain after birth: stitches and womb cramps"
+  },
+  {
+    "id": "own-breast-1-sw",
+    "topic": "breastfeeding-problems",
+    "intent": "GENERAL_POSTNATAL",
+    "urgency": "routine",
+    "heading": "Matiti yanayouma na kujaa, na kuzuia mastitis",
+    "text": "Kwa matiti yanayouma na kujaa (engorgement) baada ya kujifungua, WHO inashauri kunyonyesha kulingana na mahitaji ya mtoto (responsive breastfeeding), mkao na ushikaji mzuri wa mtoto kwenye titi, kukamua maziwa kwa mkono, na kuweka vitambaa vya joto au baridi, kulingana na anachopendelea mwanamke. Hatua hizo hizo husaidia kuzuia mastitis (uvimbe wa titi). WHO haipendekezi viuavijasumu vya kawaida kuzuia mastitis, wala sindano za oxytocin au tiba za vimeng'enya kwa matiti kujaa. Maumivu ya matiti ni mojawapo ya mambo ambayo mhudumu wa afya huuliza katika ziara za baada ya kujifungua. Mama mwenye titi linalouma, jekundu na homa aende kliniki.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-breast-1",
+    "english_text": "For painful, full (engorged) breasts after birth, WHO advises responsive breastfeeding, good positioning and attachment of the baby to the breast, expressing milk by hand, and warm or cold compresses, according to the woman's preference. The same steps help to prevent mastitis (inflammation of the breast). WHO does not recommend routine antibiotics to prevent mastitis, and does not recommend oxytocin injections or enzyme treatments for engorgement. Breast pain is one of the things the health worker asks about at postnatal visits. A mother with a painful, red breast and a fever should go to the clinic.",
+    "english_heading": "Painful, full breasts and preventing mastitis"
+  },
+  {
+    "id": "own-postnatal-5-sw",
+    "topic": "postnatal-care-mother",
+    "intent": "GENERAL_POSTNATAL",
+    "urgency": "routine",
+    "heading": "Baada ya kujifungua: haja kubwa, mazoezi, madini ya chuma na vitamini A",
+    "text": "WHO inapendekeza wanawake wapewe ushauri wa lishe na taarifa kuhusu kuzuia kufunga choo baada ya kujifungua, na haipendekezi dawa za kulainisha choo za kawaida. Wanawake wote waliojifungua wasio na sababu ya kiafya inayowazuia wafanye shughuli za mwili mara kwa mara, angalau dakika 150 kwa wiki, kwa mchanganyiko wa shughuli na kunyoosha mwili taratibu, na wapunguze muda wa kukaa. Madini ya chuma pamoja na asidi ya foliki yanaweza kutolewa kwa wiki 6 hadi 12 baada ya kujifungua pale ambapo upungufu wa damu wakati wa ujauzito ni tatizo la afya ya umma. Nyongeza za vitamini A kwa akina mama baada ya kujifungua hazipendekezwi kwa kawaida. WHO haipendekezi kwamba wanawake wote waanze mazoezi ya misuli ya nyonga baada ya kujifungua ili tu kuzuia kuvuja kwa mkojo au kinyesi. Mwanamke anayevuja mkojo au kinyesi amwambie mhudumu wake wa afya.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-postnatal-5",
+    "english_text": "WHO recommends that women are given dietary advice and information on preventing constipation after birth, and does not recommend routine laxatives. All postpartum women without a medical reason against it should do regular physical activity, at least 150 minutes a week, with a mix of activities and gentle stretching, and should limit sitting time. Iron with folic acid may be given for 6 to 12 weeks after birth where anaemia in pregnancy is a public-health concern. Vitamin A supplements for mothers after birth are not recommended routinely. WHO does not recommend that all women start pelvic floor exercises after birth just to prevent leaking of urine or stool. A woman who is leaking urine or stool should tell her health worker.",
+    "english_heading": "After birth: bowels, exercise, iron and vitamin A"
+  },
+  {
+    "id": "own-fp-1-sw",
+    "topic": "family-planning",
+    "intent": "GENERAL_POSTNATAL",
+    "urgency": "routine",
+    "heading": "Uzazi wa mpango baada ya kujifungua",
+    "text": "WHO inapendekeza taarifa na huduma za uzazi wa mpango zitolewe kama sehemu ya huduma baada ya kujifungua. Wahudumu wa afya kama wauguzi wasaidizi, wauguzi, wakunga na madaktari wanaweza kuanzisha sindano za uzazi wa mpango, kuweka vipandikizi (implants) na kuweka kitanzi (IUD). WHO pia inataja kondomu, vidonge vya mchanganyiko na vya projestini pekee, uzazi wa mpango wa dharura, Njia ya Siku Zilizo Sanifu (Standard Days Method), Njia ya Siku Mbili (TwoDay Method) na njia ya kunyonyesha kuzuia hedhi (lactational amenorrhoea method) kati ya njia ambazo wahudumu wa afya wanaweza kutoa taarifa kuzihusu. Mwanamke anaweza kuomba ushauri kuhusu njia inayomfaa katika ziara yake ya baada ya kujifungua.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-fp-1",
+    "english_text": "WHO recommends that information and services on contraception (family planning) are given as part of postnatal care. Health workers such as auxiliary nurses, nurses, midwives and doctors can start injectable contraceptives, put in implants and fit IUDs. WHO also lists condoms, combined and progestin-only pills, emergency contraception, the Standard Days Method, the TwoDay Method and the lactational amenorrhoea method among the methods that health workers can give information on. A woman can ask for advice on the method that suits her at her postnatal visit.",
+    "english_heading": "Family planning after birth"
+  },
+  {
+    "id": "own-pnd-1-sw",
+    "topic": "postnatal-depression",
+    "intent": "MENTAL_HEALTH_DISTRESS",
+    "urgency": "routine",
+    "heading": "Kujisikia huzuni au wasiwasi mwingi baada ya kujifungua",
+    "text": "WHO inapendekeza akina mama wapimwe kuona kama wana msongo wa mawazo na wasiwasi baada ya kujifungua, kwa kutumia dodoso sahihi, na kwamba wanawake wanaopatikana na dalili wapate utambuzi na matibabu. WHO pia inapendekeza programu za mazungumzo na msaada (kisaikolojia) wakati wa ujauzito na baada ya kujifungua ili kuzuia msongo wa mawazo na wasiwasi baada ya kujifungua. Mama anayejisikia huzuni sana, wasiwasi au kushindwa kukabiliana anapaswa kumwambia mhudumu wa afya. CDC inataja uchovu mwingi unaomzuia mama kujitunza au kumtunza mtoto wake, na mawazo ya kujidhuru au kumdhuru mtoto wake, kuwa ishara za hatari za dharura: anapaswa kutafuta huduma ya matibabu mara moja.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022); US CDC, Urgent Maternal Warning Signs and Symptoms (Hear Her campaign)",
+    "source_urls": [
+      "",
+      "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-pnd-1",
+    "english_text": "WHO recommends that mothers are screened for depression and anxiety after birth, using a proper questionnaire, and that women who screen positive receive diagnosis and treatment. WHO also recommends talking and support programmes (psychosocial or psychological) during pregnancy and after birth to prevent postnatal depression and anxiety. A mother who feels very sad, anxious or unable to cope should tell a health worker. The CDC lists overwhelming tiredness that stops a mother caring for herself or her baby, and thoughts of harming herself or her baby, as urgent warning signs: she should seek medical care immediately.",
+    "english_heading": "Feeling very sad or anxious after birth"
+  },
+  {
+    "id": "own-newborn-danger-1-sw",
+    "topic": "newborn-danger-signs",
+    "intent": "EMERGENCY_SIGNS",
+    "urgency": "urgent",
+    "heading": "Ishara za hatari kwa mtoto mchanga",
+    "text": "WHO inasema mtoto mchanga apelekwe kwa uchunguzi zaidi ikiwa ana ishara yoyote kati ya hizi: hanyonyi vizuri; amewahi kuwa na degedege; kupumua haraka (zaidi ya pumzi 60 kwa dakika); kifua kuingia ndani kwa nguvu wakati wa kupumua; kutosogea mwenyewe; homa (joto la mwili zaidi ya nyuzi 37.5 Celsius); joto la mwili la chini (chini ya nyuzi 35.5 Celsius); manjano yoyote katika saa 24 za kwanza baada ya kuzaliwa, au viganja vya mikono na nyayo za miguu kuwa za manjano katika umri wowote. Wazazi na familia wanahimizwa kutafuta huduma ya afya mapema wakiona ishara yoyote kati ya hizi kati ya ukaguzi. Mtoto mwenye ishara yoyote kati ya hizi anapaswa kwenda kituo cha afya bila kusubiri ziara ijayo.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-newborn-danger-1",
+    "english_text": "WHO says a newborn should be sent for further evaluation if any of these signs is present: not feeding well; a history of convulsions; fast breathing (more than 60 breaths a minute); severe chest in-drawing; no spontaneous movement; fever (temperature above 37.5 degrees Celsius); low body temperature (below 35.5 degrees Celsius); any jaundice in the first 24 hours after birth, or yellow palms and soles at any age. Parents and families are encouraged to seek health care early if they notice any of these signs between check-ups. A baby with any of these signs should go to a health facility without waiting for the next visit.",
+    "english_heading": "Danger signs in a newborn"
+  },
+  {
+    "id": "own-newborn-care-1-sw",
+    "topic": "newborn-care",
+    "intent": "CHILD_HEALTH",
+    "urgency": "routine",
+    "heading": "Kumtunza mtoto mchanga mwenye afya: kuoga, kitovu, kulala, kumsugua",
+    "text": "Kwa mtoto mchanga mwenye afya aliyezaliwa baada ya miezi tisa, WHO inapendekeza: kuchelewesha kuoga kwa mara ya kwanza kwa angalau saa 24 baada ya kuzaliwa; kuweka kikonyo cha kitovu kikiwa safi na kikavu; kumlaza mtoto chali katika mwaka wa kwanza ili kuzuia kifo cha ghafla cha mtoto mchanga; na kumsugua mwili mzima taratibu kunaweza kuzingatiwa. Kupaka chlorhexidine 4% kila siku kwenye kikonyo cha kitovu katika wiki ya kwanza kunapendekezwa tu katika maeneo ambapo vitu hatari, kama kinyesi cha wanyama, hupakwa kwenye kitovu. Mafuta au krimu za kawaida (emollients) kwa watoto wachanga wenye afya ili kuzuia magonjwa ya ngozi hazipendekezwi, na vitamini A ya kawaida kwa watoto wachanga ili kupunguza vifo haipendekezwi. Ushauri huu unahusu kuzuia kwa watoto wachanga wenye afya: mtoto mwenye ukurutu atumie mafuta ya kulainisha ngozi kama alivyoshauriwa na mhudumu wa afya.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-newborn-care-1",
+    "english_text": "For a healthy full-term newborn WHO recommends: delay the first bath for at least 24 hours after birth; keep the cord stump clean and dry; put the baby to sleep on the back during the first year to prevent sudden infant death; and gentle whole-body massage may be considered. Daily 4% chlorhexidine on the cord stump in the first week is recommended only in places where harmful substances, such as animal dung, are commonly put on the cord. Routine oils or creams (emollients) on healthy term newborns to prevent skin conditions are not recommended, and routine vitamin A for newborns to reduce deaths is not recommended. This advice is about prevention in healthy newborns: a baby who has eczema should use moisturiser as advised by the health worker.",
+    "english_heading": "Caring for a healthy newborn: bath, cord, sleeping, massage"
+  },
+  {
+    "id": "own-newborn-jaundice-1-sw",
+    "topic": "newborn-jaundice",
+    "intent": "CHILD_HEALTH",
+    "urgency": "urgent",
+    "heading": "Ngozi ya njano kwa mtoto mchanga (manjano)",
+    "text": "WHO inataja manjano (ngozi ya njano) katika saa 24 za kwanza baada ya kuzaliwa, au viganja vya mikono na nyayo za miguu kuwa za manjano katika umri wowote, kuwa ishara ya hatari: mtoto mchanga apelekwe kwa uchunguzi zaidi. WHO pia inapendekeza watoto wachanga wote wapimwe kiwango cha juu cha bilirubini (neonatal hyperbilirubinaemia) kwa transcutaneous bilirubinometer wanapoondoka kituoni. Mtoto ambaye ngozi au macho yake yanaonekana ya njano aonwe na mhudumu wa afya.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-newborn-jaundice-1",
+    "english_text": "WHO lists jaundice (yellow skin) in the first 24 hours after birth, or yellow palms and soles at any age, as a danger sign: the newborn should be sent for further evaluation. WHO also recommends that all newborns are screened for high bilirubin (neonatal hyperbilirubinaemia) with a transcutaneous bilirubinometer when they leave the facility. A baby whose skin or eyes look yellow should be seen by a health worker.",
+    "english_heading": "Yellow skin in a newborn (jaundice)"
+  },
+  {
+    "id": "own-child-bf-1-sw",
+    "topic": "breastfeeding",
+    "intent": "CHILD_HEALTH",
+    "urgency": "routine",
+    "heading": "Kunyonyesha maziwa ya mama peke yake na kupata msaada",
+    "text": "WHO inapendekeza watoto wote wanyonyeshwe maziwa ya mama peke yake tangu kuzaliwa hadi umri wa miezi 6, na kwamba akina mama washauriwe na kusaidiwa kufanya hivyo katika kila ziara ya baada ya kujifungua. Ushauri wa kunyonyesha unapaswa kutolewa kwa wanawake wote wajawazito na akina mama wenye watoto wadogo, na hauwezi kulazimishwa. Husaidia akina mama kuanza kunyonyesha mapema iwezekanavyo baada ya kuzaliwa, kukaa na mtoto wao mchana na usiku, na kuimarisha unyonyeshaji kwa ushikaji na mkao sahihi. Akina mama wanaompa mtoto pia maziwa ya kopo au vyakula vingine wanahimizwa kuendelea kunyonyesha kadiri wawezavyo, wakisaidiwa. Mama mwenye shida ya kunyonyesha amwombe muuguzi au mkunga msaada.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022); WHO recommendations on maternal health, 2nd edition (WHO, 2025), section 1.4.1 breastfeeding counselling",
+    "source_urls": [
+      "",
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-bf-1",
+    "english_text": "WHO recommends that all babies are exclusively breastfed from birth until 6 months of age, and that mothers are counselled and supported to do this at each postnatal contact. Breastfeeding counselling should be offered to all pregnant women and mothers with young children, and is never forced. It helps mothers to start breastfeeding as soon as possible after birth, to stay with their baby day and night, and to establish breastfeeding with proper attachment and positioning. Mothers who are also giving formula or other foods are encouraged to keep breastfeeding as much as they can, with support. A mother who has difficulty breastfeeding should ask the nurse or midwife for help.",
+    "english_heading": "Exclusive breastfeeding and getting help"
+  },
+  {
+    "id": "own-child-imm-1-sw",
+    "topic": "immunisation",
+    "intent": "VACCINATION_SCHED",
+    "urgency": "routine",
+    "heading": "Chanjo za mtoto mchanga",
+    "text": "WHO inapendekeza chanjo za watoto wachanga zihimizwe kulingana na mapendekezo ya hivi karibuni ya WHO ya chanjo za kawaida, na inahesabu dozi ya hepatitis B ya wakati wa kuzaliwa kuwa kipimo kimoja cha ubora wa huduma baada ya kujifungua. Mama afuate ratiba ya chanjo inayotumika Kenya, ambayo kliniki hutoa na kurekodi katika kitabu cha afya cha mtoto.",
+    "source": "WHO recommendations on maternal and newborn care for a positive postnatal experience, executive summary (WHO, 2022)",
+    "source_urls": [
+      ""
+    ],
+    "drafter_additions": [],
+    "language": "sw",
+    "review_status": "DRAFT - Swahili not reviewed by a native clinical translator",
+    "reviewer": "",
+    "reviewed_on": "",
+    "english_id": "own-child-imm-1",
+    "english_text": "WHO recommends that newborn immunisation is promoted following the latest WHO recommendations for routine immunisation, and it counts the hepatitis B birth dose as one measure of the quality of postnatal care. A mother should follow the immunisation schedule used in Kenya, which the clinic gives and records in the child's health book.",
+    "english_heading": "Immunisation of a newborn"
+  }
+]

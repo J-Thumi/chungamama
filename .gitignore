@@ -1,0 +1,44 @@
+# Dependencies / build output
+node_modules/
+.next/
+out/
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+*.egg-info/
+
+# Environment / secrets — never commit real values
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Models & caches (downloaded at runtime, several GB)
+# Anchored to repo root so backend/app/models/ is NOT ignored.
+/models/
+/hf-cache/
+.cache/
+*.onnx
+*.bin
+*.safetensors
+chungamama_asr_merged/
+
+# Local data / media experiments
+Audio/
+asr_data/
+tts_compare_out/
+Project_doc/
+*.dump
+*.sql.gz
+*.wav
+*.mp3
+
+# Logs / OS / editors
+*.log
+logs/
+.DS_Store
+.idea/
+.vscode/
