@@ -198,11 +198,13 @@ Operational rules that follow from the design:
 
 ## Known limitations
 
-- **Speech-to-text is broken:** the default `ASR_MODEL=chungamama_asr_merged`
-  checkpoint is missing from the image and is not a public Hugging Face
-  repo, so `/transcribe` returns 500. Options: supply the checkpoint, set
-  `HF_TOKEN` and accept terms for the gated Sunbird/SunflowerASR model, or
-  switch `asr.py` to an open Whisper model. Text-to-speech works.
+- **Speech-to-text uses open Whisper:** since 2026-12-25 `asr.py` defaults
+  to `openai/whisper-small` (the intended `chungamama_asr_merged` checkpoint
+  was never on the server and Sunbird/SunflowerASR is gated). It hears
+  Swahili well enough for the check-and-correct input box but a fine-tuned
+  model would do better; set `ASR_MODEL` to swap one in (SunflowerASR also
+  needs terms accepted + `HF_TOKEN`). ASR and Swahili TTS warm up at RAG
+  startup so the first voice tap is not a ~1-minute cold load.
 - **CPU latency:** on a CPU-only server with `llama3.2`, a real chat answer
   takes ~1–2 minutes (English faster than Swahili). `llama3.1` (8B) is too
   slow without a GPU. The backend chat timeout is 300s; keep proxy

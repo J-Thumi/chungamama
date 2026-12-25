@@ -105,6 +105,21 @@ def _load_store():
                         options={"num_predict": 1}, keep_alive="24h")
         except Exception as e:
             print("warm ollama failed:", e, flush=True)
+        # Voice both ways: cold ASR load + first decode and cold Swahili TTS
+        # each took ~1 min, which reads as "voice is not working". Warm them
+        # here so the first mic tap / Listen press is the fast path.
+        try:
+            from asr import warmup as asr_warmup
+            asr_warmup()
+            print("warm asr done", flush=True)
+        except Exception as e:
+            print("warm asr failed:", e, flush=True)
+        try:
+            from tts import synthesize
+            synthesize("Habari.", "sw")
+            print("warm tts done", flush=True)
+        except Exception as e:
+            print("warm tts failed:", e, flush=True)
         print("warmup done", flush=True)
     threading.Thread(target=_warm, daemon=True).start()
 

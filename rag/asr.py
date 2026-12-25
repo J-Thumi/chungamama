@@ -5,29 +5,29 @@ Loads the WAV with soundfile and hands the samples to the model, so ffmpeg is
 NOT needed (passing a filename to the transformers pipeline needs ffmpeg).
 The frontend sends 16 kHz mono WAV.
 
-SunflowerASR is Whisper large-v3 and is GATED on Hugging Face. Before first use:
-  1. Accept the terms on the model page while logged in.
-  2. Run `huggingface-cli login` (or set HF_TOKEN).
-
-The language token MUST be forced (the model card says passing a Whisper
-language name is not enough). Token ids below are from the model card table.
-To swap in your own fine-tuned checkpoint, change ASR_MODEL only.
+Default model is openai/whisper-small (open weights, multilingual incl.
+Swahili), chosen 2026-12-25 because the intended fine-tuned checkpoint
+(chungamama_asr_merged) was never present on the server and Sunbird's
+SunflowerASR is gated. Whisper-small runs acceptably on this CPU-only box
+(~5 s for a short clip once warm, ~1 GB RAM) and its Swahili is good enough
+for the check-and-correct input box, though a fine-tuned model would hear
+Swahili better. To swap in the fine-tuned checkpoint or SunflowerASR later,
+set ASR_MODEL only (SunflowerASR also needs its terms accepted + HF_TOKEN);
+both are Whisper-architecture, so nothing else here changes.
 
 Env:
-  ASR_MODEL   default Sunbird/SunflowerASR-51-african-languages
-  ASR_DEVICE  cpu (default) | cuda. CPU is the default because llama3.1 needs
-              the 6 GB GPU; large-v3 in fp16 would not fit beside it.
-Loads lazily on the first call; the first call downloads ~3 GB.
+  ASR_MODEL   default openai/whisper-small
+  ASR_DEVICE  cpu (default) | cuda
+Loads lazily on the first call; service.py warms it up at startup so the
+first real recording is not the slow one. First ever run downloads ~1 GB
+into the HF cache (persisted at /models/hf in production).
 """
 import os
 import threading
 import numpy as np
 
-ASR_MODEL = os.getenv("ASR_MODEL", "chungamama_asr_merged")
+ASR_MODEL = os.getenv("ASR_MODEL", "openai/whisper-small")
 ASR_DEVICE = os.getenv("ASR_DEVICE", "cpu").strip().lower()
-
-# From the model card's language-token table (these are Whisper's own ids).
-LANGUAGE_TOKENS = {"sw": 50318, "en": 50259}
 
 # Below this peak (0..1) a clip is treated as silence.
 SILENCE_PEAK = 0.01
@@ -48,10 +48,23 @@ def _load():
             use_gpu = ASR_DEVICE == "cuda" and torch.cuda.is_available()
             dtype = torch.float16 if use_gpu else torch.float32
             processor = WhisperProcessor.from_pretrained(ASR_MODEL)
-            model = WhisperForConditionalGeneration.from_pretrained(ASR_MODEL, torch_dtype=dtype)
+            model = WhisperForConditionalGeneration.from_pretrained(ASR_MODEL, dtype=dtype)
             model.to("cuda" if use_gpu else "cpu").eval()
             _state = (processor, model, dtype, "cuda" if use_gpu else "cpu")
         return _state
+
+
+def warmup() -> None:
+    """Load the model and run one throwaway decode, so the first real
+    recording does not pay the load + first-generate cost (~1 min cold)."""
+    import torch
+
+    processor, model, dtype, device = _load()
+    feats = processor(np.zeros(16000, dtype="float32"), sampling_rate=16000,
+                      return_tensors="pt").input_features
+    with torch.no_grad():
+        model.generate(feats.to(device, dtype), language="sw", task="transcribe",
+                       num_beams=1, do_sample=False, max_new_tokens=8)
 
 
 def _read_audio(path: str) -> np.ndarray:
@@ -78,21 +91,19 @@ def transcribe(audio_path: str, language: str = "sw") -> str:
     import torch
 
     processor, model, dtype, device = _load()
-    tok = processor.tokenizer
-    lang_id = LANGUAGE_TOKENS.get(language, LANGUAGE_TOKENS["sw"])
-    forced = [
-        (1, lang_id),
-        (2, tok.convert_tokens_to_ids("<|transcribe|>")),
-        (3, tok.convert_tokens_to_ids("<|notimestamps|>")),
-    ]
+    if language not in ("sw", "en"):
+        language = "sw"
     feats = processor(audio, sampling_rate=16000, return_tensors="pt").input_features
+    # Cap decode length by clip length; EOS normally stops it far sooner.
+    max_tokens = min(440, int(30 * len(audio) / 16000) + 32)
     with torch.no_grad():
         ids = model.generate(
             feats.to(device, dtype),
-            forced_decoder_ids=forced,
+            language=language,
+            task="transcribe",
             num_beams=1,
             do_sample=False,
-            max_new_tokens=440,
+            max_new_tokens=max_tokens,
         )
     text = processor.batch_decode(ids, skip_special_tokens=True)[0].strip()
     # Known filler the model emits on noise. Not a real question for this app.
