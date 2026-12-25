@@ -13,11 +13,18 @@ source maps in the image, so the original frontend source could not be
 recovered from the server.
 
 What is committed here: `package.json`, `next.config.js`, `public/` (images)
-and a `Dockerfile` that runs a prebuilt `.next` directory. `.next/` and
+and a `Dockerfile` that builds from source if `app/`/`src/` exists and
+otherwise runs a prebuilt `.next` directory. `.next/` and
 `node_modules/` are gitignored and **not** in git.
 
-To run it as-is you need a `.next` build in this directory (copied from the
-production image) and then `docker compose up frontend` from the repo root.
+To run it as-is, `docker compose up` from the repo root pulls the
+published `joe640/chungamama-frontend` image from DockerHub. To build
+it yourself you need a `.next` build in this directory (copied from
+the production container — see "Frontend image" in the root README)
+and then `docker compose up --build frontend`. CI likewise skips the
+frontend image until source or `.next` is in the checkout, and the
+CapRover frontend deploy is additionally gated behind the
+`ENABLE_FRONTEND_DEPLOY` repository variable.
 
 **TODO:** restore the real frontend source from wherever it was developed,
 commit it here, and switch the Dockerfile to a normal multi-stage build

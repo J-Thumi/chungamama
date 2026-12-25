@@ -29,7 +29,10 @@ from langchain_postgres import PGEngine, PGVectorStore
 
 load_dotenv()
 
-DATABASE_URL = os.environ["DATABASE_URL"]
+DATABASE_URL = os.getenv(
+    "DATABASE_URL",
+    "postgresql+psycopg://chungamama:chungamama@db:5432/chungamama",
+)
 TABLE_NAME = "moh216_chunks"
 
 # BAAI/bge-m3: a retrieval-tuned multilingual embedding model (not just a
@@ -44,8 +47,10 @@ TABLE_NAME = "moh216_chunks"
 EMBEDDING_MODEL = "BAAI/bge-m3"
 VECTOR_SIZE = 1024
 
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.1")  # Now that the GPU is in hand: llama3.1 (8B) over
-                           # llama3.2 (3B). A Q4 quant of the 8B model is
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.2")  # llama3.2 (3B) is the default: it is what
+                           # the CPU-only production server can actually run.
+                           # On a GPU machine set OLLAMA_MODEL=llama3.1 (8B);
+                           # a Q4 quant of the 8B model is
                            # ~4.7GB, fits comfortably in 6GB VRAM. This was
                            # the ONE line that needed to change for that —
                            # everything else (prompt, retrieval, classify())

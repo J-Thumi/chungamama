@@ -62,8 +62,9 @@ rag/        Assistant service: service.py (HTTP), rag_core.py (retrieval/
             ingest*.py + *_chunks.json (knowledge base), query.py (CLI)
 db/         Postgres init (pgvector extension)
 nginx/      Same-origin proxy config used by docker-compose
-docker-compose.yml
-.env.example
+.github/workflows/deploy.yml   DockerHub build/push + CapRover deploy
+docker-compose.yml             One-command full stack
+.env.example                   Optional overrides (not required)
 ```
 
 ## Prerequisites
@@ -73,30 +74,40 @@ docker-compose.yml
   RAG image with CPU torch)
 - CPU-only works but is slow (see [Known limitations](#known-limitations));
   a GPU makes chat and embeddings far faster
-- A prebuilt frontend `.next` directory in `frontend/` — the frontend
-  source is not in this repo yet, see [frontend/README.md](frontend/README.md)
+- The frontend image: the frontend source is not in this repo yet
+  (see [frontend/README.md](frontend/README.md)), so compose pulls
+  `joe640/chungamama-frontend` from DockerHub. If that image has not
+  been pushed yet, push it once — see
+  [Frontend image](#frontend-image-one-time-until-source-is-restored)
 
 ## Quickstart
 
+One command, no configuration:
+
 ```bash
-cp .env.example .env
-# Edit .env: set POSTGRES_PASSWORD, SECRET_KEY (openssl rand -hex 32),
-# and make the passwords inside DATABASE_URL / RAG_DATABASE_URL match.
-
-docker compose up -d db ollama
-docker compose exec ollama ollama pull llama3.2
-
-docker compose up -d --build
-
-# Seed the knowledge base (first run downloads the bge-m3 embedding
-# model, ~2 GB, into the hf-cache volume):
-docker compose exec rag python ingest.py          # MOH216 curated chunks
-docker compose exec rag python ingest_own.py      # additional EN/SW chunks
+docker compose up --build
 ```
 
-Then open <http://localhost:8080>. The backend API docs are at
-<http://localhost:8000/docs> and health checks at `:8000/health`
-(backend) and inside the compose network at `rag:9000/health`.
+Then open <http://localhost:8080>. That's it — no `.env` needed.
+Compose starts Postgres, Ollama, RAG, backend, frontend and the
+nginx proxy; one-shot `ollama-init` and `seed` services pull the
+`llama3.2` model and seed the MOH216 knowledge base automatically.
+The first run downloads several GB of models into named volumes
+(`ollama-data`, `hf-cache`, `db-data`) and can take a while; later
+runs start from the volumes. `docker compose up` (without `--build`)
+pulls the published `joe640/chungamama-*` images from DockerHub
+instead of building, falling back to a local build for any image that
+isn't published yet.
+
+To change defaults (ports, passwords, models), copy `.env.example`
+to `.env` and edit — compose picks it up automatically. **Change
+`POSTGRES_PASSWORD` and `SECRET_KEY` before exposing the stack
+beyond your own machine**; the built-in defaults are public.
+
+Useful endpoints once up: the app at <http://localhost:8080>, backend
+API docs at <http://localhost:8000/docs>, backend health at
+<http://localhost:8000/health>. RAG (`:9000`), Ollama (`:11434`) and
+Postgres (`:5432`) are internal to the compose network only.
 
 Verify the assistant end to end:
 
@@ -108,6 +119,9 @@ curl -s localhost:8080/api/v1/assistant/chat \
 
 Expect a grounded Swahili reply. On CPU a real question takes 1–2 minutes;
 greetings/smalltalk return instantly.
+
+Stop with `docker compose down` (add `-v` to also delete the volumes
+and re-download models next time).
 
 ### First clinician account
 
@@ -131,20 +145,20 @@ clinician self-registration is currently open to anyone.
 
 ## Environment variables
 
-All variables live in `.env` (see `.env.example` for placeholders).
-Never commit a real `.env`.
+Every variable has a development default in `docker-compose.yml`;
+`.env` (see `.env.example`) only overrides. Never commit a real
+`.env`.
 
 | Variable | Used by | Purpose |
 |----------|---------|---------|
 | `POSTGRES_USER` / `POSTGRES_PASSWORD` / `POSTGRES_DB` | db | Database credentials |
-| `DATABASE_URL` | backend | SQLAlchemy URL, `postgresql://…@db:5432/…` |
-| `RAG_DATABASE_URL` | rag | Same DB, psycopg3 form `postgresql+psycopg://…` (required by langchain-postgres) |
+| `DATABASE_URL` | backend / rag | Built by compose from `POSTGRES_*` — backend `postgresql://…@db:5432/…`, rag `postgresql+psycopg://…` |
 | `SECRET_KEY` | backend | JWT signing key — long random string |
 | `ACCESS_TOKEN_EXPIRE_MINUTES` | backend | JWT lifetime (default 1440) |
-| `ASSISTANT_SERVICE_URL` | backend | RAG chat endpoint, `http://rag:9000/chat` |
+| `ASSISTANT_SERVICE_URL` | backend | RAG chat endpoint, set by compose to `http://rag:9000/chat` |
 | `CORS_ORIGINS` | backend | JSON list of allowed browser origins |
-| `OLLAMA_HOST` | rag | Ollama base URL, `http://ollama:11434` |
-| `OLLAMA_MODEL` | rag | Generation model (default in code `llama3.1`; use `llama3.2` on CPU) |
+| `OLLAMA_HOST` | rag | Ollama base URL, set by compose to `http://ollama:11434` |
+| `OLLAMA_MODEL` | rag / ollama-init | Generation model (default `llama3.2`; use `llama3.1` only with a GPU) |
 | `OLLAMA_NUM_PREDICT` | rag | Max generated tokens (220 in production) |
 | `HF_HOME` | rag | Hugging Face cache dir (`/models/hf` volume) |
 | `HF_TOKEN` | rag | Only for gated HF models (e.g. Sunbird ASR) |
@@ -152,6 +166,7 @@ Never commit a real `.env`.
 | `EMBEDDING_DEVICE` / `MT_DEVICE` / `MT_MODEL` | rag | Embedding & translation model placement |
 | `TTS_ENGINE` | rag | Text-to-speech engine override |
 | `NEXT_PUBLIC_API_URL` | frontend | Assistant chat path (`/api/v1/assistant/chat`) |
+| `IMAGE_TAG` / `BACKEND_PORT` / `PROXY_PORT` | compose | Image tag (default `latest`) and host ports (8000 / 8080) |
 
 ## Knowledge base / ingestion
 
@@ -169,6 +184,69 @@ docker compose exec rag python query.py "Nina maumivu makali ya kichwa, nifanye 
 after changing the embedding model, since `EMBEDDING_MODEL` and
 `VECTOR_SIZE` in `rag/rag_core.py` must always match the stored vectors.
 See [rag/README.md](rag/README.md) for design details.
+
+## CI/CD: DockerHub + CapRover deploy
+
+`.github/workflows/deploy.yml` runs on every push to `main` (and
+manually via *Actions → Build, push and deploy → Run workflow*):
+
+1. **Build** `joe640/chungamama-backend` and `joe640/chungamama-rag`
+   (plus `joe640/chungamama-frontend` once the frontend source or a
+   `.next` build is in the repo), tagged `latest` and with the commit
+   SHA, and **push to DockerHub**.
+2. **Deploy** those exact SHA-tagged images to CapRover apps
+   `chungamamarag`, then `chungamamabackend` (and
+   `chungamamafrontend` only when a frontend image was built *and*
+   the repository variable `ENABLE_FRONTEND_DEPLOY` is `true`).
+   CapRover keeps each app's env vars, ports, domains and volumes
+   across image deploys; only the image changes.
+
+Add these secrets in GitHub (*Settings → Secrets and variables →
+Actions → New repository secret*) to switch it on:
+
+| Secret | Value |
+|--------|-------|
+| `DOCKERHUB_USERNAME` | `joe640` |
+| `DOCKERHUB_TOKEN` | DockerHub access token with Read & Write (DockerHub → Account Settings → Personal access tokens) |
+| `CAPROVER_URL` | `https://captain.jostech.co.ke` |
+| `CAPROVER_PASSWORD` | Your CapRover dashboard password |
+
+Until the secrets exist, the workflow only builds the images as a
+check and skips push/deploy with a notice — it never fails or touches
+production. Each app directory also has a `captain-definition` file
+for CapRover source deploys.
+
+> ⚠️ **After the first successful CapRover deploy**, remove the old
+> bind-mount patches from the backend/RAG apps (CapRover dashboard →
+> app → *App Configs* → volumes, or the `volumes` entries pointing at
+> `/root/chungamama-patches/…`). The patches are baked into the repo
+> source now, and leftover mounts would shadow the new image's code
+> with the old files. Keep the RAG `hf-cache` volume mount
+> (`/root/chungamama-models/hf` → `/models/hf`) so models are not
+> re-downloaded. Do not remove the frontend brand-patch mounts until
+> the frontend itself is deployed from restored source.
+
+### Frontend image (one-time, until source is restored)
+
+The frontend source is missing from this repo, so neither compose
+nor CI can build the frontend from a fresh clone. Build and push it
+once from the production server's prebuilt `.next` (which includes
+the Chungamama brand patch), then `docker compose up` anywhere pulls
+it:
+
+```bash
+# On the production server, in a checkout of this repo:
+FE=$(docker ps -q -f name=chungamamafrontend | head -1)
+docker cp "$FE:/app/.next" frontend/.next
+docker cp "$FE:/app/public" frontend/public
+docker build -t joe640/chungamama-frontend:latest ./frontend
+docker login -u joe640
+docker push joe640/chungamama-frontend:latest
+```
+
+Once the real frontend source is committed under `frontend/`
+(`app/` or `src/`), the Dockerfile and workflow build it
+automatically and this step is no longer needed.
 
 ## Security — read before deploying
 

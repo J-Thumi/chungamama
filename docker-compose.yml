@@ -1,26 +1,57 @@
-# Chungamama full stack. Copy .env.example to .env first (see README).
-# The rag and ollama services are internal only — do not publish their
-# ports in production; the RAG endpoints are unauthenticated by design
-# and must only be reachable through the backend.
+# Chungamama — full stack, one command:
+#
+#     docker compose up --build
+#
+# Then open http://localhost:8080
+#
+# No .env file is required: every variable below has a development
+# default. To override any of them, copy .env.example to .env and edit
+# it (compose picks it up automatically), or export the variable.
+# CHANGE POSTGRES_PASSWORD and SECRET_KEY before exposing this stack
+# beyond your own machine — the defaults are public knowledge.
+#
+# First run downloads a lot (Ollama llama3.2 ~2 GB, bge-m3 embeddings
+# ~2 GB, Whisper/NLLB/TTS models) into named volumes; later runs reuse
+# them. The `ollama-init` and `seed` one-shot services pull the LLM and
+# seed the knowledge base automatically, so nothing needs manual steps.
+#
+# Images are named joe640/chungamama-*:latest (DockerHub). With both
+# `image:` and `build:` set, `docker compose up` pulls the published
+# image first and builds from source if it is not found;
+# `docker compose up --build` always builds from source.
+#
+# FRONTEND NOTE: the frontend source is not in this repo yet (see
+# frontend/README.md), so the frontend image can only be built where a
+# prebuilt frontend/.next directory exists. Until the source is
+# restored, `docker compose up` pulls joe640/chungamama-frontend from
+# DockerHub (push it once — see README "Frontend image"). The backend,
+# RAG, database and Ollama always build/run from this repo alone.
+#
+# rag, ollama and db are internal only — never publish their ports.
+# The RAG endpoints are unauthenticated by design and must only be
+# reachable through the backend.
+
+name: chungamama
 
 services:
   db:
-    # Production runs postgres:14.5 with the vector extension added;
-    # this image ships pgvector for the same Postgres major version.
+    # Postgres 14 + pgvector (production runs postgres:14.5 + vector).
     image: pgvector/pgvector:pg14
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-chungamama}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-chungamama}
       POSTGRES_DB: ${POSTGRES_DB:-chungamama}
     volumes:
       - db-data:/var/lib/postgresql/data
       - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-chungamama}"]
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
       interval: 5s
       timeout: 3s
-      retries: 12
+      retries: 24
+      start_period: 10s
+    # Internal only: no published ports.
 
   ollama:
     image: ollama/ollama:latest
@@ -30,64 +61,136 @@ services:
       OLLAMA_KEEP_ALIVE: 24h
     volumes:
       - ollama-data:/root/.ollama
-    # Internal only: no published ports.
     healthcheck:
       test: ["CMD", "ollama", "list"]
       interval: 10s
       timeout: 5s
       retries: 6
+      start_period: 20s
+    # Internal only: no published ports.
 
-  rag:
-    build: ./rag
-    restart: unless-stopped
-    env_file: .env
+  # One-shot: pull the generation model into the ollama volume.
+  ollama-init:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama:
+        condition: service_healthy
     environment:
-      # RAG needs the psycopg3 URL form, unlike the backend.
-      DATABASE_URL: ${RAG_DATABASE_URL:-postgresql+psycopg://chungamama:change-me@db:5432/chungamama}
       OLLAMA_HOST: http://ollama:11434
-      HF_HOME: /models/hf
-    volumes:
-      - hf-cache:/models/hf
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        echo "[ollama-init] pulling $$OLLAMA_MODEL (first run downloads ~2 GB)..."
+        ollama pull "$$OLLAMA_MODEL"
+        echo "[ollama-init] model ready:"
+        ollama list
+    restart: "no"
+
+  # One-shot: create the pgvector extension/table and seed the MOH216
+  # knowledge-base chunks if the table is empty. Safe to run on every
+  # `up`: it exits immediately once chunks exist.
+  seed:
+    image: joe640/chungamama-rag:${IMAGE_TAG:-latest}
+    build: ./rag
     depends_on:
       db:
         condition: service_healthy
-      ollama:
-        condition: service_started
-    # Internal only: no published ports.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # RAG needs the psycopg3 URL form, unlike the backend.
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-chungamama}:${POSTGRES_PASSWORD:-chungamama}@db:5432/${POSTGRES_DB:-chungamama}
+      HF_HOME: /models/hf
+      EMBEDDING_DEVICE: ${EMBEDDING_DEVICE:-cpu}
+    volumes:
+      - hf-cache:/models/hf
+    command: ["python", "seed_if_empty.py"]
+    restart: "no"
+
+  rag:
+    image: joe640/chungamama-rag:${IMAGE_TAG:-latest}
+    build: ./rag
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      seed:
+        condition: service_completed_successfully
+      ollama-init:
+        condition: service_completed_successfully
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-chungamama}:${POSTGRES_PASSWORD:-chungamama}@db:5432/${POSTGRES_DB:-chungamama}
+      OLLAMA_HOST: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
+      OLLAMA_NUM_PREDICT: ${OLLAMA_NUM_PREDICT:-220}
+      HF_HOME: /models/hf
+      ASR_MODEL: ${ASR_MODEL:-openai/whisper-small}
+      ASR_DEVICE: ${ASR_DEVICE:-cpu}
+      EMBEDDING_DEVICE: ${EMBEDDING_DEVICE:-cpu}
+      MT_DEVICE: ${MT_DEVICE:-cpu}
+    volumes:
+      - hf-cache:/models/hf
+    # Internal only: no published ports. Healthcheck is in rag/Dockerfile.
 
   backend:
+    image: joe640/chungamama-backend:${IMAGE_TAG:-latest}
     build: ./backend
     restart: unless-stopped
-    env_file: .env
-    environment:
-      ASSISTANT_SERVICE_URL: http://rag:9000/chat
-    ports:
-      - "8000:8000"
     depends_on:
       db:
         condition: service_healthy
       rag:
         condition: service_started
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Backend uses the plain postgresql:// form (psycopg2).
+      DATABASE_URL: postgresql://${POSTGRES_USER:-chungamama}:${POSTGRES_PASSWORD:-chungamama}@db:5432/${POSTGRES_DB:-chungamama}
+      # Dev default only — set a real one in .env for any deployment.
+      SECRET_KEY: ${SECRET_KEY:-dev-only-change-me-in-production}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-1440}
+      ASSISTANT_SERVICE_URL: http://rag:9000/chat
+      CORS_ORIGINS: ${CORS_ORIGINS:-["http://localhost:8080", "http://localhost:3000"]}
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    # Healthcheck is in backend/Dockerfile.
 
   frontend:
+    image: joe640/chungamama-frontend:${IMAGE_TAG:-latest}
     build: ./frontend
     restart: unless-stopped
-    environment:
-      NEXT_PUBLIC_API_URL: /api/v1/assistant/chat
     depends_on:
       - backend
+    environment:
+      NEXT_PUBLIC_API_URL: /api/v1/assistant/chat
+    # No published port: reached through the proxy below.
+    # Healthcheck is in frontend/Dockerfile.
 
   # Same-origin entry point: / -> frontend, /api/ -> backend.
+  # The built frontend calls same-origin /api/... paths, so this proxy
+  # (or CapRover's nginx in production) is required.
   proxy:
     image: nginx:alpine
     restart: unless-stopped
-    ports:
-      - "8080:80"
-    volumes:
-      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
     depends_on:
       - frontend
       - backend
+    ports:
+      - "${PROXY_PORT:-8080}:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
 
 volumes:
   db-data:

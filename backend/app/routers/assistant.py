@@ -53,7 +53,7 @@ async def chat(payload: AssistantRequest, db: Session = Depends(get_db)):
     # instead of CPU. Lower this back down once that happens; a long
     # timeout here is a workaround for slow hardware, not a setting to
     # keep forever.
-    async with httpx.AsyncClient(timeout=180.0) as client:
+    async with httpx.AsyncClient(timeout=300.0) as client:
         try:
             resp = await client.post(
                 settings.ASSISTANT_SERVICE_URL,

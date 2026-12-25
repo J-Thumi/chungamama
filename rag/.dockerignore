@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-tts/
+.env
+Audio/
+asr_data/
+tts_compare_out/
+Project_doc/
+*.wav
+*.mp3

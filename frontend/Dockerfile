@@ -1,23 +1,52 @@
-# Runs the PREBUILT Next.js output (.next). The frontend source was not
-# present in the deployed image this repo was assembled from — see
-# frontend/README.md. Once source is restored, replace this with a normal
-# multi-stage build (npm ci && npm run build, then copy .next).
-FROM node:20-alpine
+# Chungamama frontend (Next.js, port 3000).
+# Published as joe640/chungamama-frontend.
+#
+# The frontend SOURCE is not in this repo yet (see frontend/README.md),
+# so this Dockerfile supports both situations automatically:
+#   1. Source present (app/ or src/ in the build context):
+#      installs dependencies and runs `npm run build`.
+#   2. Only a prebuilt .next/ present (e.g. copied from the production
+#      server): uses it as-is.
+#   3. Neither: fails with a clear message instead of a broken image.
+# Until the source is restored, CI skips the frontend build and
+# `docker compose up` pulls the published image from DockerHub.
 
+# ---------- build stage ----------
+FROM node:20-alpine AS build
+WORKDIR /app
+ENV NEXT_TELEMETRY_DISABLED=1
+
+COPY . .
+RUN --mount=type=cache,target=/root/.npm \
+    if [ -d app ] || [ -d src ]; then \
+      echo "Frontend source found: installing and building..." && \
+      npm install --no-audit --no-fund && \
+      npm run build; \
+    elif [ -d .next ]; then \
+      echo "Prebuilt .next found: using it as-is."; \
+    else \
+      echo "ERROR: no frontend source (app/ or src/) and no prebuilt .next/ in frontend/." >&2; \
+      echo "Restore the frontend source, or copy .next from the production server," >&2; \
+      echo "or pull the published image: docker pull joe640/chungamama-frontend:latest" >&2; \
+      exit 1; \
+    fi
+
+# ---------- runtime stage ----------
+FROM node:20-alpine AS runner
+WORKDIR /app
 ENV NODE_ENV=production \
     NEXT_TELEMETRY_DISABLED=1 \
     PORT=3000 \
     HOSTNAME=0.0.0.0
 
-WORKDIR /app
-
 COPY package.json next.config.js ./
-RUN npm install --omit=dev --no-audit --no-fund
+RUN --mount=type=cache,target=/root/.npm \
+    npm install --omit=dev --no-audit --no-fund \
+    && npm cache clean --force
 
-COPY public ./public
-# .next is gitignored; it must exist in the build context (from a local
-# `npm run build` once source is available, or copied from the server).
-COPY .next ./.next
+COPY --from=build /app/public ./public
+COPY --from=build /app/.next ./.next
+RUN chown -R node:node /app/.next /app/public
 
 USER node
 EXPOSE 3000
